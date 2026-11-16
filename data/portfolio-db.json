@@ -123,8 +123,9 @@
         "NLP Clustering",
         "Looker Studio"
       ],
-      "coverImage": "/uploads/projects/mortgage-hub-r123.png",
+      "coverImage": "/uploads/projects/mortgage-dashboard-dark.png",
       "gallery": [
+        "/uploads/projects/mortgage-dashboard-dark.png",
         "/uploads/projects/mortgage-hub-r123.png",
         "/uploads/projects/sales-ops-automation-99.png",
         "/uploads/projects/doc-99-experience.png"
@@ -136,12 +137,20 @@
       "year": "2026",
       "stats": [
         {
-          "label": "Error Reduction",
-          "value": "~80%"
+          "label": "Bank Submissions",
+          "value": "Rp 3.16 T"
         },
         {
-          "label": "Leads Audited",
-          "value": "8,000+"
+          "label": "Realized Akad",
+          "value": "Rp 294.5 M"
+        },
+        {
+          "label": "Underwriting Pipeline",
+          "value": "898 Cases"
+        },
+        {
+          "label": "Error Reduction",
+          "value": "~80%"
         }
       ],
       "createdAt": "2026-11-01T23:26:35.000Z",

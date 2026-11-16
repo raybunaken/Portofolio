@@ -8,6 +8,9 @@ import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Footer";
 import { getProfile, getProjects, getArticles } from "@/lib/db";
 
+export const dynamic = "force-dynamic";
+export const revalidate = 0;
+
 export default async function HomePage() {
   const [profile, projects, articles] = await Promise.all([
     getProfile(),
