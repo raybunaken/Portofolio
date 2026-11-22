@@ -1,0 +1,10 @@
+{
+  "name": "porto-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP Server for Dzaky Rayssa Portfolio CMS",
+  "main": "index.mjs",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2"
+  }
+}
