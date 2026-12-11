@@ -1,6 +1,7 @@
 import React from "react";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
+import RoleExperienceSection from "@/components/RoleExperienceSection";
 import ProjectsSection from "@/components/ProjectsSection";
 import ArticlesSection from "@/components/ArticlesSection";
 import TechStackSection from "@/components/TechStackSection";
@@ -23,6 +24,7 @@ export default async function HomePage() {
       <Navbar />
       <main className="flex-1">
         <Hero profile={profile} projects={projects} />
+        <RoleExperienceSection projects={projects} />
         <ProjectsSection projects={projects} />
         <ArticlesSection articles={articles} />
         <TechStackSection profile={profile} />

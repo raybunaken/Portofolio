@@ -45,6 +45,12 @@ export default function Navbar() {
               Projects
             </Link>
             <Link
+              href="/#experience"
+              className="hover:text-zinc-950 transition-colors"
+            >
+              Experience
+            </Link>
+            <Link
               href="/#articles"
               className="hover:text-zinc-950 transition-colors"
             >
@@ -122,6 +128,13 @@ export default function Navbar() {
               className="py-1 hover:text-zinc-950"
             >
               Projects
+            </Link>
+            <Link
+              href="/#experience"
+              onClick={() => setMobileMenuOpen(false)}
+              className="py-1 hover:text-zinc-950"
+            >
+              Experience
             </Link>
             <Link
               href="/#articles"
