@@ -61,16 +61,15 @@ export default function Hero({ profile, projects = [] }: HeroProps) {
             <div className="flex items-center justify-between text-[10px] font-mono text-zinc-500 mb-1.5">
               <span className="flex items-center gap-1">
                 <GitCommit className="w-3 h-3 text-zinc-400" />
-                <span>Sprint Commits</span>
+                <span>Weekly Focus</span>
               </span>
-              <span className="text-emerald-700 font-semibold">99.2% SLA</span>
+              <span className="text-emerald-700 font-semibold">KPR and Bank and Media</span>
             </div>
             {/* 14-day commit activity block visualization */}
             <div className="grid grid-cols-7 gap-1">
               {[8, 12, 15, 6, 18, 14, 20, 9, 16, 22, 11, 19, 25, 17].map((count, idx) => (
                 <div
                   key={idx}
-                  title={`${count} commits`}
                   className={`h-3 rounded-xs transition-colors ${
                     count > 20
                       ? "bg-zinc-900"
@@ -159,41 +158,15 @@ export default function Hero({ profile, projects = [] }: HeroProps) {
             Labor market demand clustering and curriculum matching
           </p>
 
-          {/* BoardUI Horizontal Bar List Component */}
+          {/* Skill-gap summary, no invented scores */}
           <div className="space-y-2 p-2.5 bg-zinc-50 rounded-xl border border-zinc-200/70">
-            <div>
-              <div className="flex items-center justify-between text-[10px] font-mono text-zinc-600 mb-1">
-                <span>Competency Match</span>
-                <span className="font-semibold text-zinc-900">94.2%</span>
-              </div>
-              <div className="w-full h-1.5 rounded-full bg-zinc-200 overflow-hidden">
-                <div className="w-[94.2%] h-full rounded-full bg-emerald-500" />
-              </div>
-            </div>
-
-            <div>
-              <div className="flex items-center justify-between text-[10px] font-mono text-zinc-600 mb-1">
-                <span>NLP Pipeline Precision</span>
-                <span className="font-semibold text-zinc-900">89.5%</span>
-              </div>
-              <div className="w-full h-1.5 rounded-full bg-zinc-200 overflow-hidden">
-                <div className="w-[89.5%] h-full rounded-full bg-zinc-800" />
-              </div>
-            </div>
-
-            <div>
-              <div className="flex items-center justify-between text-[10px] font-mono text-zinc-600 mb-1">
-                <span>Clustering Latency</span>
-                <span className="font-semibold text-zinc-900">&lt;240ms</span>
-              </div>
-              <div className="w-full h-1.5 rounded-full bg-zinc-200 overflow-hidden">
-                <div className="w-[78%] h-full rounded-full bg-zinc-600" />
-              </div>
-            </div>
+            <p className="text-[11px] text-zinc-600 leading-relaxed">
+              Labor market demand mapped to university syllabi, with Python and cloud database integrations for candidate gap scoring.
+            </p>
           </div>
 
           <div className="mt-2.5 flex items-center justify-between text-[10px] text-zinc-400 font-mono">
-            <span>Team Lead / National Semifinal</span>
+            <span>Top 480 National Semifinal</span>
             <span className="text-zinc-900 font-semibold group-hover:underline">Case Study &rarr;</span>
           </div>
         </Link>
@@ -226,7 +199,7 @@ export default function Hero({ profile, projects = [] }: HeroProps) {
                 <span className="text-[10px] text-zinc-500 font-medium ml-1.5">Error Reduction</span>
               </div>
               <span className="text-[10px] font-mono font-semibold text-emerald-700 bg-white px-1.5 py-0.5 rounded border border-zinc-200">
-                -80.4%
+                Up to 80%
               </span>
             </div>
 
@@ -255,22 +228,22 @@ export default function Hero({ profile, projects = [] }: HeroProps) {
             </div>
 
             <div className="flex items-center justify-between text-[10px] text-zinc-500 font-mono mt-1 pt-1 border-t border-zinc-200/50">
-              <span>Week 1 (Spreadsheets)</span>
-              <span>Week 8 (Hub SSOT)</span>
+              <span>Before (Spreadsheets)</span>
+              <span>After (Hub)</span>
             </div>
           </div>
 
           <div className="flex items-center justify-between text-[11px] pt-1">
-            <span className="text-zinc-500 font-medium">8,000+ Records Clustered</span>
+            <span className="text-zinc-500 font-medium">Workflow 50% Faster</span>
             <span className="font-semibold text-zinc-950 group-hover:underline">View Pipeline &rarr;</span>
           </div>
         </Link>
       </div>
 
-      {/* CARD 4: Bottom-Center -> RevOps & Telephony 3CX Audio Waveform Widget */}
+      {/* CARD 4: Bottom-Center -> Sales Operations and Telephony 3CX Audio Waveform Widget */}
       <div className="hidden lg:block absolute left-1/2 -translate-x-1/2 bottom-[1.5%] xl:bottom-[2.5%] z-20 transition-all duration-300 hover:scale-105 hover:z-30 animate-float-1">
         <Link
-          href="/project/revops-telephony-pipeline-automation"
+          href="/project/mortgage-intelligence-hub"
           className="block w-96 glass-card rounded-2xl p-4 shadow-xs border border-zinc-200/90 group hover:border-zinc-300 transition-all bg-white/95"
         >
           <div className="flex items-center justify-between mb-2">
@@ -286,8 +259,8 @@ export default function Hero({ profile, projects = [] }: HeroProps) {
           {/* BoardUI Audio Waveform and CDR Frequency Bars */}
           <div className="p-3 bg-zinc-50 rounded-xl border border-zinc-200/70 mb-2">
             <div className="flex items-center justify-between text-[11px] mb-2 font-mono">
-              <span className="text-zinc-800 font-semibold">Real-Time CDR Ingestion</span>
-              <span className="text-emerald-700 font-semibold">240ms Latency</span>
+              <span className="text-zinc-800 font-semibold">CDR Ingestion</span>
+              <span className="text-emerald-700 font-semibold">Automated Call Tagging</span>
             </div>
 
             {/* Waveform Equalizer Bars */}
@@ -307,7 +280,7 @@ export default function Hero({ profile, projects = [] }: HeroProps) {
           </div>
 
           <div className="flex items-center justify-between text-[11px] text-zinc-600 font-mono">
-            <span>12,450+ Call Records Audited</span>
+            <span>Google Apps Script Automation</span>
             <span className="font-semibold text-zinc-950 group-hover:underline">Inspect Architecture &rarr;</span>
           </div>
         </Link>
@@ -333,7 +306,7 @@ export default function Hero({ profile, projects = [] }: HeroProps) {
             </div>
             <div className="absolute bottom-2.5 left-3.5 right-3.5 text-white">
               <span className="text-[10px] uppercase tracking-wider font-mono text-zinc-300">
-                Founder & Lead Dev
+                Founder
               </span>
               <h4 className="text-xs font-bold truncate">Skillsy (skillsy.my.id)</h4>
             </div>
@@ -342,26 +315,8 @@ export default function Hero({ profile, projects = [] }: HeroProps) {
           {/* BoardUI Circular Radial Progress / Score Ring */}
           <div className="p-3.5 bg-white">
             <div className="flex items-center gap-3">
-              <div className="relative w-11 h-11 shrink-0 flex items-center justify-center">
-                <svg className="w-11 h-11 -rotate-90" viewBox="0 0 36 36">
-                  <path
-                    className="text-zinc-200"
-                    strokeWidth="3.5"
-                    stroke="currentColor"
-                    fill="none"
-                    d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"
-                  />
-                  <path
-                    className="text-zinc-950"
-                    strokeDasharray="94.6, 100"
-                    strokeWidth="3.5"
-                    strokeLinecap="round"
-                    stroke="currentColor"
-                    fill="none"
-                    d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"
-                  />
-                </svg>
-                <span className="absolute text-[10px] font-bold font-mono text-zinc-950">94.6%</span>
+              <div className="w-11 h-11 shrink-0 rounded-full bg-zinc-950 text-white flex items-center justify-center text-xs font-bold">
+                AI
               </div>
               <div className="min-w-0 flex-1">
                 <p className="text-xs font-bold text-zinc-950">Explainable Skill Score</p>
@@ -370,7 +325,7 @@ export default function Hero({ profile, projects = [] }: HeroProps) {
             </div>
 
             <div className="mt-3 pt-2.5 border-t border-zinc-100 flex items-center justify-between text-xs">
-              <span className="text-zinc-500 text-[11px] font-mono">Cohort Top 480</span>
+              <span className="text-zinc-500 text-[11px] font-mono">BI Hackathon Top 480</span>
               <span className="font-semibold text-zinc-950 group-hover:underline flex items-center gap-1 text-[11px]">
                 <span>Case Study</span>
                 <ExternalLink className="w-3 h-3" />
@@ -389,43 +344,23 @@ export default function Hero({ profile, projects = [] }: HeroProps) {
           <div className="flex items-center justify-between mb-2">
             <span className="text-xs font-bold text-zinc-950">Indo-RoBERTa ABSA</span>
             <span className="text-[10px] font-mono font-medium text-zinc-700 bg-zinc-100 px-2 py-0.5 rounded-md border border-zinc-200/60">
-              PyTorch NLP
+              Indo-RoBERTa NLP
             </span>
           </div>
 
-          {/* BoardUI Categorical Sentiment Breakdown Bar */}
+          {/* Sentiment summary, no invented distribution */}
           <div className="p-3 bg-zinc-50 rounded-xl border border-zinc-200/70 mb-2">
-            <div className="flex items-center justify-between text-[10px] font-mono text-zinc-600 mb-1.5">
-              <span>Sentiment Distribution</span>
-              <span className="font-semibold text-zinc-900">&gt;90% Time Saved</span>
-            </div>
-
-            {/* Segmented multi-color progress bar */}
-            <div className="w-full h-2 rounded-full overflow-hidden flex bg-zinc-200">
-              <div style={{ width: "82%" }} className="h-full bg-emerald-500" title="82% Positive" />
-              <div style={{ width: "14%" }} className="h-full bg-zinc-500" title="14% Neutral" />
-              <div style={{ width: "4%" }} className="h-full bg-rose-500" title="4% Negative" />
-            </div>
-
-            <div className="flex items-center justify-between text-[9px] font-mono text-zinc-500 mt-1.5">
-              <span className="flex items-center gap-1">
-                <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 inline-block" /> 82% Pos
-              </span>
-              <span className="flex items-center gap-1">
-                <span className="w-1.5 h-1.5 rounded-full bg-zinc-500 inline-block" /> 14% Neu
-              </span>
-              <span className="flex items-center gap-1">
-                <span className="w-1.5 h-1.5 rounded-full bg-rose-500 inline-block" /> 4% Neg
-              </span>
-            </div>
+            <p className="text-[11px] text-zinc-600 leading-relaxed">
+              Aspect extraction with the Gemini API and sentiment classification with Indo-RoBERTa.
+            </p>
           </div>
 
           <div className="p-2 bg-white rounded-lg border border-zinc-200/70 text-[10px] text-zinc-700 font-mono">
-            [INFERENCE] 18ms | 8,000+ reviews
+            [PIPELINE] Playwright, Gemini API, Indo-RoBERTa
           </div>
 
           <div className="mt-2.5 flex items-center justify-between text-[10px] text-zinc-400 font-mono">
-            <span>Selenium + Transformers</span>
+            <span>Playwright + Indo-RoBERTa</span>
             <span className="text-zinc-950 font-semibold group-hover:underline">Benchmarks &rarr;</span>
           </div>
         </Link>
@@ -457,8 +392,8 @@ export default function Hero({ profile, projects = [] }: HeroProps) {
           {/* BoardUI Regression Scatter Plot Visualization */}
           <div className="p-2.5 bg-zinc-50 rounded-xl border border-zinc-200/70">
             <div className="flex items-center justify-between text-[10px] font-mono text-zinc-600 mb-1">
-              <span>Quantitative Correlation</span>
-              <span className="font-semibold text-zinc-900">R2 = 0.78</span>
+              <span>Research Scope</span>
+              <span className="font-semibold text-zinc-900">Pre and Post COVID</span>
             </div>
 
             {/* Regression SVG visualizer */}
@@ -479,7 +414,7 @@ export default function Hero({ profile, projects = [] }: HeroProps) {
           </div>
 
           <div className="mt-2.5 flex items-center justify-between text-[10px] text-zinc-500 font-mono">
-            <span>Python Statsmodels</span>
+            <span>Python</span>
             <span className="font-semibold text-zinc-950 group-hover:underline">Read Research &rarr;</span>
           </div>
         </Link>
@@ -491,16 +426,16 @@ export default function Hero({ profile, projects = [] }: HeroProps) {
       <div className="relative z-30 max-w-2xl lg:max-w-3xl mx-auto px-4 text-center my-auto">
         {/* Big Bold Headline */}
         <h1 className="text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-zinc-950 leading-[1.08] mb-6">
-          AI Engineering & <br className="hidden sm:inline" />
+          Data Analyst & <br className="hidden sm:inline" />
           <span>
-            Revenue Operations<span className="text-zinc-400">.</span>
+            Applied AI<span className="text-zinc-400">.</span>
           </span>
         </h1>
 
         {/* Subtitle */}
         <p className="text-base sm:text-lg text-zinc-600 leading-relaxed mb-10 max-w-xl mx-auto">
           {profile.headline ||
-            "Building explainable AI scoring systems, applied NLP pipelines, and data-driven revenue operations architectures that scale from zero to one."}
+            "Turning operational data into dashboards, automation, and applied AI that managers can act on."}
         </p>
 
         {/* Dual CTA Buttons */}
@@ -541,7 +476,7 @@ export default function Hero({ profile, projects = [] }: HeroProps) {
       <div className="lg:hidden w-full max-w-lg mx-auto px-4 mt-12 space-y-4 z-20">
         <div className="text-center mb-4">
           <span className="text-xs font-semibold uppercase tracking-wider text-zinc-700 bg-zinc-100 px-3 py-1 rounded-md border border-zinc-200">
-            Featured 8 Production Projects
+            Featured 8 Projects
           </span>
         </div>
 

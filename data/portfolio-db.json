@@ -1,127 +1,116 @@
 {
   "profile": {
     "name": "Dzaky Rayssa Buntoro",
-    "role": "AI Engineer & Sales Operations Analyst",
-    "headline": "Building explainable AI systems, NLP pipelines, and data-driven revenue operations.",
-    "bio": "Informatics Engineering graduate from Universitas Muhammadiyah Surakarta specializing in Natural Language Processing (NLP), AI automation, and business strategy. Sales Operations Analyst at 99 Group (Rumah123.com) and Founder of Skillsy (Alibaba Cloud AI Catalyst Program Cohort & Top 480 Bank Indonesia Hackathon).",
-    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80",
+    "role": "Data Analyst | AI Automation & Applied AI",
+    "headline": "Data Analyst turning mortgage operations data into dashboards, automation, and applied AI that managers can act on.",
+    "bio": "Informatics Engineering graduate from Universitas Muhammadiyah Surakarta. Sales Operations Analyst at 99 Group (Rumah123.com) in the KPR and Bank and Media division. I work as a data analyst first: executive dashboards, data automation, and applied AI workflows for mortgage operations. Founder of Skillsy, Alibaba Cloud AI Catalyst Program Cohort.",
+    "avatar": "https://avatars.githubusercontent.com/u/268957748?v=4",
     "statusBadge": "Alibaba Cloud AI Catalyst | 99 Group (Rumah123)",
     "location": "South Jakarta, Indonesia",
     "email": "DzakyRayssa7@gmail.com",
-    "github": "https://github.com/dzakybuntoro",
-    "linkedin": "https://linkedin.com/in/dzakybuntoro",
-    "kaggle": "https://www.kaggle.com/dzakyrayssa",
-    "twitter": "https://x.com/dzakybuntoro",
-    "instagram": "https://instagram.com/dzakybuntoro",
+    "github": "https://github.com/raybunaken",
+    "linkedin": "https://www.linkedin.com/in/dzaky-rayssa-buntoro-b13694318/",
     "resumeUrl": "https://drive.google.com/file/d/1FMdt6bH_VMHjKaUQ3736MW0n2QSDb_CF/view?usp=sharing",
     "driveFolderUrl": "https://drive.google.com/drive/folders/1uKGvF30uoCoSe8vA7UP3oXcdq2jf2i3O?usp=sharing",
     "stats": [
       {
-        "label": "Analysis Errors Cut",
-        "value": "~80%"
+        "label": "Workflow Faster",
+        "value": "50%"
       },
       {
-        "label": "Lead Records Clustered",
-        "value": "8,000+"
+        "label": "Analysis Errors Cut",
+        "value": "~80%"
       },
       {
         "label": "Hackathon Rank",
         "value": "Top 480"
       },
       {
-        "label": "Review Time Slashed",
-        "value": ">90%"
+        "label": "Campaign Leads",
+        "value": "+25%"
       }
     ],
     "featuredTech": [
       {
-        "name": "Python",
-        "category": "Language"
+        "name": "Python (Pandas, NumPy)",
+        "category": "Data Analytics and BI"
       },
       {
-        "name": "Indo-RoBERTa (NLP)",
-        "category": "AI & NLP"
+        "name": "SQL",
+        "category": "Data Analytics and BI"
       },
       {
-        "name": "LangChain & RAG",
-        "category": "AI Architecture"
+        "name": "Google Sheets and Excel",
+        "category": "Data Analytics and BI"
       },
       {
-        "name": "FastAPI & Streamlit",
-        "category": "Backend"
+        "name": "Google Apps Script",
+        "category": "Data Analytics and BI"
       },
       {
-        "name": "Alibaba Cloud & GCP",
-        "category": "Cloud"
+        "name": "Looker Studio",
+        "category": "Data Analytics and BI"
       },
       {
-        "name": "SQL & PostgreSQL",
-        "category": "Database"
+        "name": "AI-Assisted Data Workflows",
+        "category": "Applied AI and Automation"
       },
       {
-        "name": "Selenium & Scraping",
-        "category": "Data Pipeline"
+        "name": "Claude Code, Cursor, n8n",
+        "category": "Applied AI and Automation"
       },
       {
-        "name": "Looker & Power BI",
-        "category": "Analytics"
+        "name": "LLM Evaluation and Prompt Engineering",
+        "category": "Applied AI and Automation"
       },
       {
-        "name": "RevOps & P&L Modeling",
-        "category": "Strategy"
+        "name": "MCP",
+        "category": "Applied AI and Automation"
+      },
+      {
+        "name": "Indo-RoBERTa",
+        "category": "Applied AI and Automation"
+      },
+      {
+        "name": "Playwright",
+        "category": "Applied AI and Automation"
+      },
+      {
+        "name": "Alibaba Cloud",
+        "category": "Cloud and Databases"
+      },
+      {
+        "name": "GCP",
+        "category": "Cloud and Databases"
+      },
+      {
+        "name": "Neon (Serverless Postgres)",
+        "category": "Cloud and Databases"
+      },
+      {
+        "name": "Firebase",
+        "category": "Cloud and Databases"
+      },
+      {
+        "name": "Git/GitHub",
+        "category": "Cloud and Databases"
       }
     ]
   },
   "projects": [
     {
-      "id": "proj-skillsy",
-      "slug": "skillsy-ai-career-analytics",
-      "title": "Skillsy (skillsy.my.id) - Explainable AI Career & Skill Diagnostics",
-      "summary": "Founder & Lead Developer. Selected into the Alibaba Cloud AI Catalyst Program with dedicated compute infrastructure. Built a client-side local-first career copilot and explainable skill scoring engine.",
-      "content": "# Skillsy - Explainable AI Career Analytics & Skill Diagnostics Platform\n\n**Founder & Lead Developer (Alibaba Cloud AI Catalyst Program Cohort)**\n\n## Overview\nSkillsy (accessible at `skillsy.my.id`) addresses the lack of transparency in automated career assessment and recruitment matching. Rather than relying on opaque 'black-box' scoring, Skillsy utilizes a local-first client-side copilot with BYOK LLM integration (Google Gemini, Groq) and weighted evaluation algorithms.\n\n## Program Achievements\n- **Alibaba Cloud AI Catalyst Program**: Selected for cohort acceptance, securing dedicated AI/cloud compute credits and specialized architectural consultation from Alibaba Cloud engineers.\n- **Bank Indonesia Hackathon (Top 480)**: Advanced the initial prototype into an active AI-driven career analytics startup platform.\n\n## Architecture & Tech Stack\n- **Client-Side Manifest V3 Extension**: Local DOM parsing on active job tabs with zero intermediary data harvesting.\n- **Explainable Scoring Engine**: Designed rule-assisted knowledge-base scoring algorithms that output direct, interpretable skill diagnostic feedback.\n- **Interactive Document Editor**: In-browser PDF resume generator with dynamic floating AI revision bubble.",
-      "category": "AI & Startup",
-      "tags": [
-        "Python",
-        "FastAPI",
-        "Explainable AI",
-        "Alibaba Cloud",
-        "Gemini API"
-      ],
-      "coverImage": "/uploads/projects/skillsy-banner.png",
-      "gallery": [
-        "/uploads/projects/skillsy-banner.png"
-      ],
-      "demoUrl": "https://skillsy.my.id",
-      "githubUrl": "https://github.com/raybunaken/Skillsy",
-      "featured": true,
-      "client": "Skillsy Venture",
-      "year": "2026",
-      "stats": [
-        {
-          "label": "Program",
-          "value": "Alibaba Cloud AI"
-        },
-        {
-          "label": "Hackathon",
-          "value": "Top 480 BI"
-        }
-      ],
-      "createdAt": "2026-11-01T23:26:35.000Z",
-      "updatedAt": "2026-11-01T23:26:35.000Z"
-    },
-    {
       "id": "proj-mortgage-hub",
       "slug": "mortgage-intelligence-hub",
       "title": "Mortgage Intelligence Hub - 99 Group (Rumah123.com)",
-      "summary": "Consolidated 30+ fragmented spreadsheets into a centralized RevOps executive pipeline, diagnosing Q3 pipeline bottlenecks and cutting analysis errors by ~80%.",
-      "content": "# Mortgage Intelligence Hub - Enterprise Operations Architecture\n\n**Sales Operations Analyst at 99 Group (Rumah123.com)**\n\n## Challenge\nMortgage sales and operations pipelines were fragmented across 30+ disjointed Google Sheets, banking portals, and CRM telephony records, causing manual cross-referencing delays and reconciliation errors.\n\n## Impact & Engineered Solutions\n- **Single Source of Truth**: Architected the centralized RevOps executive dashboard giving management a helicopter view of multi-channel attribution and pipeline performance.\n- **Operational Auditing & Accuracy**: Slashed manual cross-referencing cycles and analysis errors by **~80%** with automated data validation pipelines.\n- **AI-Driven Lead Quality Audit**: Clustered 8,000+ lead interaction records using NLP to uncover operational SOP deviations and conversion bottlenecks.\n- **Take-Over & New Booking Calculators**: Engineered interactive operational tools and pipeline calculators directly deployed for mortgage workflows during major Harpropnas campaigns.",
-      "category": "Data & RevOps",
+      "summary": "Executive KPI dashboard and pipeline automation for mortgage operations at 99 Group. Multi-source reporting automated with Python, SQL, and Google Apps Script. Workflow 50% faster, data errors down up to 80%.",
+      "content": "# Mortgage Intelligence Hub - 99 Group (Rumah123.com)\n\n**Sales Operations Analyst at 99 Group (Rumah123.com)**\n\n## Overview\nCentralized executive KPI dashboard for mortgage operations, giving management visibility into pipeline, lead sources, and conversion gaps.\n\n## What I Built\n- **Executive KPI Dashboard and Pipeline Automation**: multi-source reporting automated with Python, SQL, and Google Apps Script. Workflow 50% faster, data errors down up to 80%.\n- **KPR Calculators and WhatsApp Outreach**: custom mortgage calculator, plus 25% more campaign leads, and an automated WhatsApp outreach tool to prevent lead drop-off.\n- **AI Feature Evaluation**: worked with AI Engineers to evaluate AI Voice Call, Chatbot, and internal CRM enhancements, with 30% higher lead actionability.\n- **FY2027 Forecasting and Capacity Analysis**: full-year 2027 target forecasting and capacity bottleneck analysis. Saved IDR 30M per semester in operational budget, operational SLA 25% faster.\n- **Telephony and CRM Automation**: integrated 3CX telephony logs with CRM lead records for automated call tagging, using Google Apps Script triggers and automated data verification scripts.",
+      "category": "Data Analytics",
       "tags": [
         "Python",
-        "RevOps",
-        "CRM Architecture",
-        "NLP Clustering",
-        "Looker Studio"
+        "SQL",
+        "Google Apps Script",
+        "Looker Studio",
+        "Data Automation"
       ],
       "coverImage": "/uploads/projects/mortgage-dashboard-dark.png",
       "gallery": [
@@ -137,73 +126,139 @@
       "year": "2026",
       "stats": [
         {
-          "label": "Bank Submissions",
-          "value": "Rp 3.16 T"
-        },
-        {
-          "label": "Realized Akad",
-          "value": "Rp 294.5 M"
-        },
-        {
-          "label": "Underwriting Pipeline",
-          "value": "898 Cases"
+          "label": "Workflow Faster",
+          "value": "50%"
         },
         {
           "label": "Error Reduction",
           "value": "~80%"
+        },
+        {
+          "label": "Campaign Leads",
+          "value": "+25%"
+        },
+        {
+          "label": "Lead Actionability",
+          "value": "+30%"
         }
       ],
       "createdAt": "2026-11-01T23:26:35.000Z",
       "updatedAt": "2026-11-01T23:26:35.000Z"
     },
     {
-      "id": "proj-sigap",
-      "slug": "sigap-bank-indonesia-hackathon",
-      "title": "SIGAP Platform - Labor Market Skill-Gap Analysis (Bank Indonesia Hackathon)",
-      "summary": "Team Lead & Product Strategist for Top 480 Hackathon Bank Indonesia 2026. Designed end-to-end skill-gap analytics connecting industry demand with personalized learning paths.",
-      "content": "# SIGAP Platform - Bank Indonesia Hackathon 2026\n\n**Top 480 Semifinalist | Team Lead & Product Strategist**\n\n## Overview\nSIGAP connects Indonesian labor market requirements with individual higher-education curricula and personalized upskilling pathways.\n\n## Key Deliverables\n- Led cross-functional team across research, data pipeline design, and interactive UI prototyping.\n- Built labor-market skill taxonomy mapping real-time job vacancy demands against university syllabi.\n- Implemented Python and cloud database integrations for instantaneous candidate gap scoring.\n\n## Official Presentation Deck\n- **Google Drive Presentation (PPT)**: [View Document (Drive)](https://drive.google.com/file/d/15L8yZNyHnuaHhie0Ada8X6Iho36uzN8Q/view?usp=sharing)",
-      "category": "Product & AI",
+      "id": "proj-avm-portal",
+      "slug": "property-avm-multi-bank-portal",
+      "title": "Property AVM (LightGBM) + Multi-Bank Partner Portal - 99 Group (Rumah123.com)",
+      "summary": "LightGBM property valuation model trained on 2M+ cleaned listings, plus an automated multi-bank partner portal connecting national partner banks directly to the Rumah123 mortgage system.",
+      "content": "# Property AVM and Multi-Bank Partner Portal - 99 Group (Rumah123.com)\n\n**Sales Operations Analyst at 99 Group (Rumah123.com)**\n\n## Overview\nA property automated valuation model and a partner portal for mortgage operations.\n\n## What I Built\n- **Multi-Bank Mortgage Partner Portal**: automated portal connecting national partner banks directly to the Rumah123 KPR system.\n- **LightGBM Property AVM**: property valuation model trained on 2M+ listings cleaned with multi-tier cleaning, error rate below 19%.",
+      "category": "Data Science",
       "tags": [
+        "LightGBM",
         "Python",
-        "Product Strategy",
-        "Market Taxonomy",
-        "Cloud DB",
-        "Streamlit"
+        "SQL",
+        "Data Cleaning"
       ],
-      "coverImage": "/uploads/projects/sigap-hackathon.png",
+      "coverImage": "/uploads/projects/mortgage-hub-r123.png",
       "gallery": [
-        "/uploads/projects/sigap-hackathon.png"
+        "/uploads/projects/mortgage-hub-r123.png"
       ],
-      "demoUrl": "https://drive.google.com/file/d/15L8yZNyHnuaHhie0Ada8X6Iho36uzN8Q/view?usp=sharing",
-      "githubUrl": "https://github.com/dzakybuntoro/sigap-bi",
+      "demoUrl": "",
+      "githubUrl": "",
       "featured": true,
-      "client": "Bank Indonesia Hackathon",
+      "client": "99 Group / Rumah123",
       "year": "2026",
       "stats": [
         {
-          "label": "Hackathon Rank",
-          "value": "Top 480"
+          "label": "Listings Trained",
+          "value": "2M+"
         },
         {
-          "label": "Role",
-          "value": "Team Lead"
+          "label": "Error Rate",
+          "value": "<19%"
+        }
+      ],
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "proj-skillsy",
+      "slug": "skillsy-ai-career-analytics",
+      "title": "Skillsy (skillsy.my.id) - Explainable AI Career & Skill Diagnostics",
+      "summary": "Founder and Product Builder. Alibaba Cloud AI Catalyst Program Cohort and Bank Indonesia Hackathon 2026 semifinalist. AI web plugin for structured data extraction, knowledge base mapping, and prompt engineering for job-to-profile matching and application drafting.",
+      "content": "# Skillsy - AI Career and Skill Diagnostics Platform\n\n**Founder and Product Builder (Alibaba Cloud AI Catalyst Program Cohort)**\n\n## Overview\nSkillsy (skillsy.my.id) is an AI web plugin I built to help with job applications. It extracts structured data, maps knowledge bases, and uses prompt engineering to automate job-to-profile matching and application drafting.\n\n## Program\n- **Alibaba Cloud AI Catalyst Program**: selected for the cohort.\n- **Bank Indonesia Hackathon 2026**: semifinalist.",
+      "category": "AI & Startup",
+      "tags": [
+        "Python",
+        "Alibaba Cloud",
+        "Prompt Engineering",
+        "Knowledge Base Mapping"
+      ],
+      "coverImage": "/uploads/projects/skillsy-banner.png",
+      "gallery": [
+        "/uploads/projects/skillsy-banner.png"
+      ],
+      "demoUrl": "https://skillsy.my.id",
+      "githubUrl": "https://github.com/raybunaken/Skillsy",
+      "featured": true,
+      "client": "Skillsy",
+      "year": "2026",
+      "stats": [
+        {
+          "label": "Program",
+          "value": "Alibaba Cloud AI"
+        },
+        {
+          "label": "Hackathon",
+          "value": "Top 480 BI"
         }
       ],
       "createdAt": "2026-11-01T23:26:35.000Z",
       "updatedAt": "2026-11-01T23:26:35.000Z"
+    },
+    {
+      "id": "proj-gemma-benchmark",
+      "slug": "gemma-self-healing-benchmark",
+      "title": "Autonomous Data Pipeline Self-Healing Benchmark - Google Gemma Paper Track",
+      "summary": "Lead Researcher and AI Evaluator, September 2026. Benchmark of 100 Python and pytest scenarios for LLM repair accuracy under schema drift. DOI 10.34740/kaggle/w/115143.",
+      "content": "# Autonomous Data Pipeline Self-Healing Benchmark\n\n**Lead Researcher and AI Evaluator (Google Gemma Paper Track, September 2026)**\n\n## Overview\nA benchmark for LLM repair accuracy when data pipeline schemas drift.\n\n## Results\n- Benchmark of 100 Python and pytest scenarios for LLM repair accuracy under schema drift.\n- 96% Pass@1 for direct renames.\n- Structured SQL DDL metadata injection raised pd.merge join accuracy from 0% to 80%.\n\n## Publication\n- **DOI**: [10.34740/kaggle/w/115143](https://doi.org/10.34740/kaggle/w/115143)",
+      "category": "AI Research",
+      "tags": [
+        "Python",
+        "pytest",
+        "LLM Evaluation",
+        "SQL"
+      ],
+      "coverImage": "/uploads/projects/mortgage-dashboard-dark.png",
+      "gallery": [],
+      "demoUrl": "https://doi.org/10.34740/kaggle/w/115143",
+      "githubUrl": "",
+      "featured": true,
+      "client": "Google Gemma Paper Track",
+      "year": "2026",
+      "stats": [
+        {
+          "label": "Pass@1 Direct Renames",
+          "value": "96%"
+        },
+        {
+          "label": "Join Accuracy After DDL Metadata",
+          "value": "80%"
+        }
+      ],
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
     },
     {
       "id": "proj-absa-nlp",
       "slug": "aspect-based-sentiment-analysis",
-      "title": "Aspect-Based Sentiment Analysis (ABSA) & Ulasan.id",
-      "summary": "Implemented fine-tuned Indo-RoBERTa and T5 models to extract fine-grained business aspects and classify multi-class customer sentiment from unstructured reviews.",
-      "content": "# Aspect-Based Sentiment Analysis (ABSA) for Indonesian Customer Feedback\n\n**Lead Researcher & Developer (Final Academic Project & Technopreneurship)**\n\n## Technical Implementation\n- Fine-tuned transformer models (`Indo-RoBERTa` and `T5`) to perform aspect extraction and multi-class sentiment polarity classification.\n- Built automated web scraping pipelines using Selenium and BeautifulSoup to gather and curate raw consumer feedback.\n- Slashed manual review analysis time by **>90%** with high contextual accuracy.\n\n## Research & Presentation\n- **Project Document (Drive)**: [View Technopreneurship Project Ulasan.id](https://drive.google.com/file/d/1ojbeNcs-CRdHnmKc72U1GeWx8Ks7BjEe/view?usp=sharing)",
+      "title": "Aspect-Based Sentiment Analysis (ABSA) and Customer Insights System",
+      "summary": "Skripsi at Universitas Muhammadiyah Surakarta, 2025-2026. End-to-end pipeline: data collection with Python and Playwright, aspect extraction with the Gemini API, sentiment classification with Indo-RoBERTa, and visual topic reporting.",
+      "content": "# Aspect-Based Sentiment Analysis (ABSA) and Customer Insights System\n\n**Data and NLP Analyst, Skripsi at Universitas Muhammadiyah Surakarta (2025-2026)**\n\n## Pipeline\n- Collected data with Python and Playwright.\n- Extracted aspects with the Gemini API.\n- Classified sentiment with Indo-RoBERTa.\n- Built visual topic reporting to surface customer pain points.\n\n## Research and Presentation\n- **Project Document (Drive)**: [View Project Document (Drive)](https://drive.google.com/file/d/1ojbeNcs-CRdHnmKc72U1GeWx8Ks7BjEe/view?usp=sharing)",
       "category": "AI & NLP",
       "tags": [
         "Indo-RoBERTa",
-        "T5 Transformer",
-        "PyTorch",
-        "Selenium",
+        "Gemini API",
+        "Playwright",
         "NLP"
       ],
       "coverImage": "/uploads/projects/ulasan-id-absa.png",
@@ -212,55 +267,14 @@
         "/uploads/projects/thesis-skripsi.png"
       ],
       "demoUrl": "https://drive.google.com/file/d/1ojbeNcs-CRdHnmKc72U1GeWx8Ks7BjEe/view?usp=sharing",
-      "githubUrl": "https://github.com/dzakybuntoro/indonesian-absa",
+      "githubUrl": "",
       "featured": true,
-      "client": "Research Project",
+      "client": "Universitas Muhammadiyah Surakarta",
       "year": "2026",
       "stats": [
         {
-          "label": "Time Slashed",
-          "value": ">90%"
-        },
-        {
           "label": "Model",
           "value": "Indo-RoBERTa"
-        }
-      ],
-      "createdAt": "2026-11-01T23:26:35.000Z",
-      "updatedAt": "2026-11-01T23:26:35.000Z"
-    },
-    {
-      "id": "proj-gmaps-intelligence",
-      "slug": "google-maps-review-intelligence",
-      "title": "Google Maps Review Intelligence - SIML Conference",
-      "summary": "Published conference paper: 'Design and Development of a Business Intelligence Dashboard for Sentiment Analysis and Topic Extraction from Google Maps Reviews Using Deep Learning'.",
-      "content": "# Google Maps Review Intelligence\n\n**Published Researcher, SIML Conference 2025-2026**\n\n## Overview\nAutomated end-to-end scraping and sentiment analytics pipeline processing consumer reviews across 100+ business locations.\n\n- **Paper Title**: *Design and Development of a Business Intelligence Dashboard for Sentiment Analysis and Topic Extraction from Google Maps Reviews Using Deep Learning*\n- **Lead Researcher**: Dzaky Rayssa Buntoro\n- **Official Document (Drive)**: [View SIML Conference Paper](https://drive.google.com/file/d/1W3TLzvuQ31graHcVvEbB5zkDp8UmJRNX/view?usp=sharing)\n\n## Highlights\n- Integrated Selenium headless scrapers with Streamlit analytical dashboards.\n- Enabled local businesses to track aspect-level service quality metrics in real-time.",
-      "category": "Research & AI",
-      "tags": [
-        "Selenium",
-        "Streamlit",
-        "NLP",
-        "Data Scraping",
-        "Python"
-      ],
-      "coverImage": "/uploads/projects/gmaps-siml-paper.png",
-      "gallery": [
-        "/uploads/projects/gmaps-siml-paper.png",
-        "/uploads/projects/loa-acceptance.png"
-      ],
-      "demoUrl": "https://drive.google.com/file/d/1W3TLzvuQ31graHcVvEbB5zkDp8UmJRNX/view?usp=sharing",
-      "githubUrl": "https://github.com/dzakybuntoro/gmaps-intelligence",
-      "featured": true,
-      "client": "SIML Conference",
-      "year": "2025",
-      "stats": [
-        {
-          "label": "Profiles Analyzed",
-          "value": "100+"
-        },
-        {
-          "label": "Automation",
-          "value": "100% End-to-End"
         }
       ],
       "createdAt": "2026-11-01T23:26:35.000Z",
@@ -285,7 +299,7 @@
         "/uploads/projects/market-shifts-sinta4.png"
       ],
       "demoUrl": "https://journal.akb.ac.id/index.php/jami/article/view/380",
-      "githubUrl": "https://github.com/dzakybuntoro/macroeconomic-tech-equities",
+      "githubUrl": "",
       "featured": true,
       "client": "Sinta 4 Journal",
       "year": "2025",
@@ -303,37 +317,29 @@
       "updatedAt": "2026-11-01T23:26:35.000Z"
     },
     {
-      "id": "proj-telephony-automation",
-      "slug": "revops-telephony-pipeline-automation",
-      "title": "Sales Operations Automation 99.co - Email Generator & Activity Logger",
-      "summary": "Integrated 3CX telephony logs with enterprise CRM lead tracking, building custom Google Apps Script and Python automations that eliminated repetitive manual tasks.",
-      "content": "# Sales Operations Automation 99.co\n\n**Sales Operations Analyst at 99 Group (Rumah123.com)**\n\n- **Project Document (Drive)**: [View Sales Operations Automation Deck](https://drive.google.com/file/d/1IWK0b5KeZEcCB5Qy_nenoN-_BNijMRMf/view?usp=sharing)\n\n## Key Deliverables\n- Integrated VoIP / Telephony logs (3CX) with CRM lead records for automated call tagging and SLA tracking.\n- Developed Google Apps Script triggers and automated data verification scripts.",
-      "category": "Operations Engineering",
+      "id": "proj-sigap",
+      "slug": "sigap-bank-indonesia-hackathon",
+      "title": "SIGAP Platform - Labor Market Skill-Gap Analysis (Bank Indonesia Hackathon)",
+      "summary": "Top 480, Bank Indonesia Hackathon 2026. Skill-gap analytics connecting industry demand with personalized learning paths.",
+      "content": "# SIGAP Platform - Bank Indonesia Hackathon 2026\n\n**Top 480 Semifinalist**\n\n## Overview\nSIGAP connects Indonesian labor market requirements with individual higher-education curricula and personalized upskilling pathways.\n\n## Key Deliverables\n- Built labor-market skill taxonomy mapping real-time job vacancy demands against university syllabi.\n- Implemented Python and cloud database integrations for candidate gap scoring.\n\n## Official Presentation Deck\n- **Google Drive Presentation (PPT)**: [View Document (Drive)](https://drive.google.com/file/d/15L8yZNyHnuaHhie0Ada8X6Iho36uzN8Q/view?usp=sharing)",
+      "category": "Data Analytics",
       "tags": [
-        "3CX",
-        "CRM Architecture",
-        "Google Apps Script",
-        "Automation",
-        "RevOps"
+        "Python",
+        "Skill-Gap Analysis"
       ],
-      "coverImage": "/uploads/projects/sales-ops-automation-99.png",
+      "coverImage": "/uploads/projects/sigap-hackathon.png",
       "gallery": [
-        "/uploads/projects/sales-ops-automation-99.png",
-        "/uploads/projects/doc-99-experience.png"
+        "/uploads/projects/sigap-hackathon.png"
       ],
-      "demoUrl": "https://drive.google.com/file/d/1IWK0b5KeZEcCB5Qy_nenoN-_BNijMRMf/view?usp=sharing",
+      "demoUrl": "https://drive.google.com/file/d/15L8yZNyHnuaHhie0Ada8X6Iho36uzN8Q/view?usp=sharing",
       "githubUrl": "",
       "featured": true,
-      "client": "99 Group",
+      "client": "Bank Indonesia Hackathon",
       "year": "2026",
       "stats": [
         {
-          "label": "Telephony",
-          "value": "3CX Integration"
-        },
-        {
-          "label": "SOP Compliance",
-          "value": "100% Tracked"
+          "label": "Hackathon Rank",
+          "value": "Top 480"
         }
       ],
       "createdAt": "2026-11-01T23:26:35.000Z",
@@ -342,34 +348,32 @@
     {
       "id": "proj-maha-offset",
       "slug": "maha-offset-expansion-dashboard",
-      "title": "Customer Segmentation (K-Means) & Market Expansion - Percetakan Maha Offset",
-      "summary": "Published research paper and market intelligence dashboard: 'ANALISIS SEGMENTASI PELANGGAN MENGGUNAKAN ALGORITMA K-MEANS CLUSTERING UNTUK OPTIMALISASI STRATEGI PEMASARAN'.",
-      "content": "# Customer Segmentation (K-Means) & Market Research\n\n**Data & Market Research Intern at Percetakan Maha Offset**\n\n- **Paper Title**: *ANALISIS SEGMENTASI PELANGGAN MENGGUNAKAN ALGORITMA K-MEANS CLUSTERING UNTUK OPTIMALISASI STRATEGI PEMASARAN DI PERCETAKAN MAHAOFFSET*\n- **Author**: Dzaky Rayssa Buntoro\n- **Document (Drive)**: [View Publication PDF (Drive)](https://drive.google.com/file/d/1cxOCQkKkF00CUX27C3icY3Gca5Iq_mwb/view?usp=sharing)\n\n## Achievements\n- Conducted market research and customer segmentation clustering across regional printing sectors.\n- Built interactive geospatial and sales visualization dashboards supporting executive territory expansion.",
+      "title": "Market Research and Data Processing - Percetakan Maha Offset",
+      "summary": "Data Intern at Percetakan Maha Offset, January to February 2025. Market research and data processing in Solo Raya.",
+      "content": "# Market Research and Data Processing - Percetakan Maha Offset\n\n**Data Intern at Percetakan Maha Offset (January-February 2025)**\n\n## What I Did\n- Conducted market research in Solo Raya.\n- Processed data to support marketing and business decisions.",
       "category": "Market Intelligence",
       "tags": [
-        "Looker Studio",
         "Market Research",
-        "Business Analytics",
-        "BI Dashboards"
+        "Data Processing"
       ],
       "coverImage": "/uploads/projects/mahaoffset-kmeans.png",
       "gallery": [
         "/uploads/projects/mahaoffset-kmeans.png",
         "/uploads/projects/mahaoffset-certificate.png"
       ],
-      "demoUrl": "https://drive.google.com/file/d/1cxOCQkKkF00CUX27C3icY3Gca5Iq_mwb/view?usp=sharing",
+      "demoUrl": "",
       "githubUrl": "",
       "featured": true,
       "client": "Percetakan Maha Offset",
       "year": "2025",
       "stats": [
         {
-          "label": "Expansion Strategy",
-          "value": "Data-Driven"
+          "label": "Role",
+          "value": "Data Intern"
         },
         {
-          "label": "Dashboards",
-          "value": "Looker Studio"
+          "label": "Period",
+          "value": "Jan-Feb 2025"
         }
       ],
       "createdAt": "2026-11-01T23:26:35.000Z",
@@ -382,7 +386,7 @@
       "slug": "explainable-ai-career-diagnostics",
       "title": "Why Explainable AI Beats Black-Box Scoring in Career & Skill Diagnostics",
       "excerpt": "Lessons learned from building Skillsy under the Alibaba Cloud AI Catalyst Program: structured knowledge bases versus opaque embeddings.",
-      "content": "# Why Explainable AI Beats Black-Box Scoring in Career & Skill Diagnostics\n\nWhen we founded **Skillsy**, we realized the biggest pitfall in automated HR and recruitment tech: candidate distrust in opaque AI scores.\n\n## The Black-Box Problem\nCandidates who receive a score of '72%' with no breakdown have no actionable path forward.\n\n## Our Solution at Skillsy\nBy combining weighted structured knowledge bases with transparent LLM validation, we provide deterministic, actionable gap feedback.\n\n```python\ndef calculate_skill_alignment(candidate_nodes, benchmark_nodes):\n    return weighted_graph_score(candidate_nodes, benchmark_nodes)\n```",
+      "content": "# Why Explainable AI Beats Black-Box Scoring in Career & Skill Diagnostics\n\nWhen we founded **Skillsy**, we realized the biggest pitfall in automated HR and recruitment tech: candidate distrust in opaque AI scores.\n\n## The Black-Box Problem\nCandidates who receive a score with no breakdown have no actionable path forward.\n\n## Our Solution at Skillsy\nBy combining weighted structured knowledge bases with transparent LLM validation, we provide actionable gap feedback.",
       "coverImage": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80",
       "gallery": [
         "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80",
@@ -391,13 +395,12 @@
       "tags": [
         "AI Architecture",
         "Skillsy",
-        "NLP",
-        "Machine Learning"
+        "NLP"
       ],
       "category": "AI Architecture",
       "readTime": "5 min read",
       "published": true,
-      "claps": 194,
+      "claps": 0,
       "createdAt": "2026-11-03T10:00:00.000Z",
       "updatedAt": "2026-11-03T10:00:00.000Z"
     },
@@ -405,64 +408,60 @@
       "id": "art-2",
       "slug": "revops-pipeline-optimization",
       "title": "How We Slashed Operational Analysis Errors by 80% at 99 Group",
-      "excerpt": "Consolidating 30+ fragmented spreadsheets into an automated Single Source of Truth for mortgage and sales operations.",
-      "content": "# How We Slashed Operational Analysis Errors by 80% at 99 Group\n\nManaging multi-channel attribution and lead tracking across banking partners is fraught with manual reconciliation errors.\n\n## The Architecture of the Mortgage Intelligence Hub\nWe centralized disparate spreadsheets, CRM records, and telephony logs into a unified RevOps pipeline with automated validation rules.\n\n1. Automated cross-referencing.\n2. Real-time SLA bottleneck alerts.\n3. Transparent P&L modeling.",
+      "excerpt": "Consolidating fragmented spreadsheets into an automated Single Source of Truth for mortgage and sales operations.",
+      "content": "# How We Slashed Operational Analysis Errors by 80% at 99 Group\n\nManaging multi-channel attribution and lead tracking across banking partners is fraught with manual reconciliation errors.\n\n## The Architecture of the Mortgage Intelligence Hub\nWe centralized disparate spreadsheets, CRM records, and telephony logs into a unified operations pipeline with automated validation rules.\n\n1. Automated cross-referencing.\n2. Automated data validation rules.\n3. A single dashboard for pipeline visibility.",
       "coverImage": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80",
       "gallery": [
         "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80"
       ],
       "tags": [
-        "RevOps",
         "Data Analytics",
         "99 Group",
         "Automation"
       ],
-      "category": "Strategy & Data",
+      "category": "Data Analytics",
       "readTime": "4 min read",
       "published": true,
-      "claps": 158,
+      "claps": 0,
       "createdAt": "2026-11-02T15:30:00.000Z",
       "updatedAt": "2026-11-02T15:30:00.000Z"
     },
     {
       "id": "art-3",
       "slug": "fine-tuning-indo-roberta-aspect-sentiment",
-      "title": "Aspect-Based Sentiment Analysis at Scale with Indo-RoBERTa and PyTorch",
-      "excerpt": "How automated NLP review parsing slashed customer feedback audit times by over 90% across 8,000+ localized comments.",
-      "content": "# Aspect-Based Sentiment Analysis at Scale with Indo-RoBERTa and PyTorch\n\nGeneric sentiment models fail on complex domain reviews. We fine-tuned Indo-RoBERTa to extract dual aspect-sentiment tuples with high precision.",
+      "title": "Aspect-Based Sentiment Analysis at Scale with Indo-RoBERTa",
+      "excerpt": "How Indo-RoBERTa aspect extraction and sentiment classification turn unstructured Indonesian customer reviews into usable insight.",
+      "content": "# Aspect-Based Sentiment Analysis at Scale with Indo-RoBERTa\n\nGeneric sentiment models fail on complex domain reviews. We used Indo-RoBERTa to extract aspect and sentiment from Indonesian customer reviews.",
       "coverImage": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80",
       "gallery": [],
       "tags": [
         "NLP",
-        "PyTorch",
-        "Indo-RoBERTa",
-        "Transformers"
+        "Indo-RoBERTa"
       ],
       "category": "Machine Learning",
       "readTime": "6 min read",
       "published": true,
-      "claps": 87,
+      "claps": 0,
       "createdAt": "2026-11-01T12:00:00.000Z",
       "updatedAt": "2026-11-01T12:00:00.000Z"
     },
     {
       "id": "art-4",
       "slug": "automating-sla-telephony-verification",
-      "title": "Architecting Real-Time 3CX Telephony Audits and CDR Extraction",
-      "excerpt": "Bridging VoIP telephony logs with enterprise CRM pipelines to achieve zero-latency SLA compliance and agent performance scoring.",
-      "content": "# Architecting Real-Time 3CX Telephony Audits and CDR Extraction\n\nSales operations live or die by response velocity. This guide outlines how we automated call record extraction and SLA tracking with sub-second latency.",
+      "title": "Automating 3CX Telephony Audits and CDR Extraction",
+      "excerpt": "Bridging VoIP telephony logs with CRM pipelines for automated call tagging and SLA tracking.",
+      "content": "# Automating 3CX Telephony Audits and CDR Extraction\n\nSales operations depend on reliable call records. This guide outlines how we automated call record extraction and SLA tracking by integrating 3CX telephony logs with CRM lead records, using Google Apps Script triggers and automated data verification scripts.",
       "coverImage": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80",
       "gallery": [],
       "tags": [
         "Telephony",
-        "RevOps",
         "3CX",
-        "Pipeline"
+        "Automation"
       ],
       "category": "Engineering",
       "readTime": "5 min read",
       "published": true,
-      "claps": 62,
+      "claps": 0,
       "createdAt": "2026-10-28T09:00:00.000Z",
       "updatedAt": "2026-10-28T09:00:00.000Z"
     }

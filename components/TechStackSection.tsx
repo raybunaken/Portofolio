@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import { Cpu, Terminal, Database, Cloud, Palette, Award, ArrowUpRight, FolderOpen } from "lucide-react";
+import { Cpu, Terminal, Cloud, BarChart3, BrainCircuit, Award, ArrowUpRight, FolderOpen } from "lucide-react";
 import { Profile } from "@/lib/types";
 
 interface TechStackSectionProps {
@@ -11,24 +11,24 @@ interface TechStackSectionProps {
 export default function TechStackSection({ profile }: TechStackSectionProps) {
   const categories = [
     {
-      title: "Frontend & UI",
-      icon: Palette,
-      skills: ["React 19", "Next.js 16", "TypeScript", "Tailwind CSS v4", "Framer Motion", "Radix UI"],
+      title: "Data Analytics & BI",
+      icon: BarChart3,
+      skills: ["Python (Pandas, NumPy)", "SQL", "Google Sheets & Excel", "Google Apps Script", "Looker Studio", "Statistical Analysis"],
     },
     {
-      title: "Backend & Systems",
-      icon: Terminal,
-      skills: ["Node.js", "Express / Fastify", "RESTful APIs", "GraphQL", "WebSockets", "Server Actions"],
+      title: "Applied AI & Automation",
+      icon: BrainCircuit,
+      skills: ["AI-Assisted Data Workflows", "Claude Code", "Cursor", "n8n", "LLM Evaluation & Prompt Engineering", "MCP", "Applied NLP (Indo-RoBERTa)", "Playwright"],
     },
     {
-      title: "Databases & Storage",
-      icon: Database,
-      skills: ["PostgreSQL", "SQLite", "Prisma ORM", "Drizzle ORM", "Redis", "Supabase"],
-    },
-    {
-      title: "DevOps & Tooling",
+      title: "Cloud & Databases",
       icon: Cloud,
-      skills: ["Git & GitHub", "Docker", "Vercel / Railway", "CI/CD Actions", "Linux / Bash", "Turbopack"],
+      skills: ["Alibaba Cloud", "Google Cloud Platform (GCP)", "Neon (Serverless Postgres)", "Firebase", "Git & GitHub"],
+    },
+    {
+      title: "Focus Areas",
+      icon: Terminal,
+      skills: ["Data Automation", "Business Intelligence & Dashboarding", "Data Science Models", "Applied AI Workflows"],
     },
   ];
 
@@ -44,7 +44,7 @@ export default function TechStackSection({ profile }: TechStackSectionProps) {
             Tools & Technologies
           </h2>
           <p className="text-zinc-500 text-sm sm:text-base mt-2">
-            The modern technologies, frameworks, and tools I use to build production-grade web applications.
+            The data, analytics, and applied AI tools I use in my work as a data analyst.
           </p>
         </div>
 
@@ -90,7 +90,7 @@ export default function TechStackSection({ profile }: TechStackSectionProps) {
                 Certifications & Specializations
               </h3>
               <p className="text-zinc-500 text-xs sm:text-sm mt-1">
-                Official certificates from PwC, Deloitte, BCG, Dicoding, and Google with direct Drive verification.
+                Certificates and job simulations, with direct verification links. Forage entries are job simulations, not employment or professional certificates.
               </p>
             </div>
 
@@ -109,7 +109,7 @@ export default function TechStackSection({ profile }: TechStackSectionProps) {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {[
               {
-                title: "Generative AI Engineering with LLMs",
+                title: "Generative AI & LLM Development",
                 issuer: "Dicoding",
                 credentialId: "ID: L4PQ9NNJ4PO1",
                 url: "https://www.dicoding.com/certificates/L4PQ9NNJ4PO1",
@@ -118,28 +118,28 @@ export default function TechStackSection({ profile }: TechStackSectionProps) {
               {
                 title: "Technology Consulting Simulation",
                 issuer: "PwC US",
-                credentialId: "Forage Verified",
+                credentialId: "Forage Job Simulation",
                 url: "https://drive.google.com/file/d/1iLKXStlxklki1ypq7VSeDzhzTAnGXC7J/view?usp=sharing",
                 domain: "Consulting",
               },
               {
                 title: "Data Analytics Job Simulation",
                 issuer: "Deloitte Australia",
-                credentialId: "Forage Verified",
+                credentialId: "Forage Job Simulation",
                 url: "https://drive.google.com/file/d/1AwMVarYh6L2yULNq9eOiv5r8fTWuLyj9/view?usp=sharing",
                 domain: "Data Analytics",
               },
               {
                 title: "Data for Decision Makers",
                 issuer: "BCG",
-                credentialId: "Forage Verified",
+                credentialId: "Forage Job Simulation",
                 url: "https://drive.google.com/file/d/1RPIk2-mqhAFsBuT9nm_ego7yekXaOssL/view?usp=sharing",
                 domain: "Business Strategy",
               },
               {
-                title: "Google Data Analytics Professional",
+                title: "Google Data Analytics Foundations",
                 issuer: "Coursera",
-                credentialId: "Professional Certificate",
+                credentialId: "Foundations Course, Jan 2025",
                 url: "https://drive.google.com/file/d/1f_cwgezPhBUerFPIva36EuexhH_qhAPi/view?usp=sharing",
                 domain: "Analytics & SQL",
               },
