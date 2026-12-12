@@ -150,13 +150,14 @@
       "id": "proj-avm-portal",
       "slug": "property-avm-multi-bank-portal",
       "title": "Property AVM (LightGBM) + Multi-Bank Partner Portal - 99 Group (Rumah123.com)",
-      "summary": "LightGBM property valuation model trained on 2M+ cleaned listings, plus an automated multi-bank partner portal connecting national partner banks directly to the Rumah123 mortgage system.",
-      "content": "# Property AVM and Multi-Bank Partner Portal - 99 Group (Rumah123.com)\n\n**Sales Operations Analyst at 99 Group (Rumah123.com)**\n\n## Overview\nA property automated valuation model and a partner portal for mortgage operations.\n\n## What I Built\n- **Multi-Bank Mortgage Partner Portal**: automated portal connecting national partner banks directly to the Rumah123 KPR system.\n- **LightGBM Property AVM**: property valuation model trained on 2M+ listings cleaned with multi-tier cleaning, error rate below 19%.",
+      "summary": "An MVP automated valuation model for Indonesian property: LightGBM quantile models (P10, P50, P90) trained on 2M+ cleaned listings, served via FastAPI with a calculator and per-city model audit pages. The KPR team uses it to show customers their estimated appraisal value upfront, with a roadmap to offer it to bank partners.",
+      "content": "In a mortgage application, the bank appraisal decides the final plafond. Customers usually apply blind, and when the appraisal comes in below expectations the deal dies late, after weeks of process. The KPR team needed a fast, credible estimate of market value before submission, down to the kecamatan level, with the uncertainty shown honestly instead of one magic number.\n\nI built the model as three LightGBM quantile models, P10, P50, and P90, trained on more than two million property listings collected nationally and cleaned in multiple tiers for duplicates and outliers. Features are deliberately simple and explainable: city, district, land size, building size, floors, and certificate type. Management chose to focus the rollout on Jabodetabek first, while the data pipeline is already national in scope. The models are served through a FastAPI service with API key protection and district-level benchmarks, so other tools can call the valuation instead of copying spreadsheets around.\n\nAround the model sits the product the team actually touches. A calculator takes property specs, or imports them straight from a Rumah123 listing link or a WhatsApp chat text, and returns the P10 bank-safe floor, the P50 fair market estimate, and the P90 upper bound in plain language, with a risk flag when a requested plafond sits too close to the appraisal ceiling. Bedah Data audit pages show, per city, the raw market data behind the model: price distribution per kecamatan, quarterly price trends, sample density, and where the model is accurate or blind. On recent held-out test data the median prediction error is under 19%, and about three quarters of transactions land inside the P10 to P90 corridor.\n\nToday it is an MVP in the hands of the KPR team, used as an upsell tool: customers who apply through Rumah123 can know their estimated appraisal value upfront instead of guessing. The longer-term plan is to offer the valuation to bank partners, which is still a long road. Alongside it, I built the multi-bank partner portal that connects partner banks directly to the Rumah123 KPR system for mortgage submissions.",
       "category": "Data Science",
       "tags": [
         "LightGBM",
         "Python",
-        "SQL",
+        "FastAPI",
+        "Quantile Regression",
         "Data Cleaning"
       ],
       "coverImage": "https://drive.google.com/thumbnail?id=1zCQOcu8NdiLdqT0Gic_dCqeOKdaPPttf&sz=w1600",
@@ -174,8 +175,16 @@
           "value": "2M+"
         },
         {
-          "label": "Error Rate",
+          "label": "Median Error",
           "value": "<19%"
+        },
+        {
+          "label": "Output",
+          "value": "P10 / P50 / P90"
+        },
+        {
+          "label": "Status",
+          "value": "MVP, Jabodetabek Focus"
         }
       ],
       "createdAt": "2026-12-11T00:00:00.000Z",
