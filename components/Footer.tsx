@@ -27,9 +27,6 @@ export default function Footer() {
             <Link href="/#stack" className="hover:text-zinc-950 transition-colors">
               Tech Stack
             </Link>
-            <Link href="/admin" className="hover:text-zinc-950 transition-colors">
-              Admin CMS
-            </Link>
           </div>
 
           <div className="text-xs text-zinc-400 flex items-center gap-1 font-mono">
