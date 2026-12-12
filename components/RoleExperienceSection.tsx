@@ -78,17 +78,17 @@ const ROLES: RoleItem[] = [
     id: "role-skillsy",
     company: "Skillsy (skillsy.my.id)",
     tabLabel: "Skillsy",
-    roleTitle: "Founder & Product Builder",
+    roleTitle: "Builder, Personal Project",
     period: "2026 - Present",
     badge: "Alibaba Cloud AI Catalyst",
     whoIAm:
-      "Founder and Product Builder of Skillsy, an AI web plugin I built myself. Selected into the Alibaba Cloud AI Catalyst Program Cohort.",
+      "I built Skillsy, an open-source AI career copilot browser extension, as a personal project. It is supported by the Alibaba Cloud AI Catalyst program.",
     roleSummary:
-      "Skillsy extracts structured data, maps knowledge bases, and uses prompt engineering to automate job-to-profile matching and application drafting.",
+      "Skillsy reads a job posting from the active browser tab, audits skill gaps against a structured profile, and generates a tailored one-page CV, cover letter, and recruiter note, with a validator that flags anything not found in the profile.",
     responsibilities: [
-      "Built an AI web plugin for structured data extraction from job-related content.",
-      "Built knowledge base mapping for job-to-profile matching.",
-      "Used prompt engineering to automate application drafting and job-to-profile matching.",
+      "Built a Manifest V3 browser extension that extracts job postings from LinkedIn, JobStreet, Glints, and Kalibrr tabs.",
+      "Built an honesty validator that checks generated metrics and skills against the user's structured profile and flags anything unverified.",
+      "Designed the local-first architecture: profile in browser storage, bring-your-own-key LLM calls, no remote database.",
     ],
     accomplishments: [],
     projectIds: ["proj-skillsy"],

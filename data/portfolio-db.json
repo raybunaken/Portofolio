@@ -184,15 +184,16 @@
     {
       "id": "proj-skillsy",
       "slug": "skillsy-ai-career-analytics",
-      "title": "Skillsy (skillsy.my.id) - Explainable AI Career & Skill Diagnostics",
-      "summary": "Founder and Product Builder. Alibaba Cloud AI Catalyst Program Cohort and Bank Indonesia Hackathon 2026 semifinalist. AI web plugin for structured data extraction, knowledge base mapping, and prompt engineering for job-to-profile matching and application drafting.",
-      "content": "# Skillsy - AI Career and Skill Diagnostics Platform\n\n**Founder and Product Builder (Alibaba Cloud AI Catalyst Program Cohort)**\n\n## Overview\nSkillsy (skillsy.my.id) is an AI web plugin I built to help with job applications. It extracts structured data, maps knowledge bases, and uses prompt engineering to automate job-to-profile matching and application drafting.\n\n## Program\n- **Alibaba Cloud AI Catalyst Program**: selected for the cohort.\n- **Bank Indonesia Hackathon 2026**: semifinalist.",
-      "category": "AI & Startup",
+      "title": "Skillsy (skillsy.my.id) - AI Career Copilot Browser Extension",
+      "summary": "An open-source browser extension I built to tailor job applications honestly. It reads a job posting from the active tab, audits skill gaps against a structured profile, and generates a one-page A4 CV, cover letter, and recruiter note, with a validator that flags any metric or skill not found in the profile.",
+      "content": "Skillsy started from a problem I had myself. Tailoring a CV for every job posting is slow, and most AI tools make it worse by inventing experience you do not have. So I built an open-source browser extension that reads a job posting straight from the tab you are on, whether that is LinkedIn, JobStreet, Glints, or Kalibrr, and drafts a one-page A4 CV, a cover letter, and a short recruiter note matched to that posting.\n\nThe core of the project is honesty. Your profile is stored as structured data and treated as the single source of truth. The model is instructed to use only facts from that profile, and after generation a validator checks every metric and skill in the output against the profile, flagging anything it cannot find. When a posting asks for something your profile does not cover, Skillsy asks you about it in a short gap interview instead of quietly claiming it, then saves your answer so future applications can use it.\n\nEverything runs local-first in the browser. The CV is parsed on your own machine, the profile lives in browser storage, and the extension works with your own API key, so there is no account and no remote database holding your data. Skillsy is at version 0.8.0, runs on Chrome, Edge, Brave, and Arc, and is supported by the Alibaba Cloud AI Catalyst program.",
+      "category": "Applied AI",
       "tags": [
-        "Python",
-        "Alibaba Cloud",
+        "Browser Extension",
+        "Manifest V3",
+        "LLM Integration",
         "Prompt Engineering",
-        "Knowledge Base Mapping"
+        "Alibaba Cloud"
       ],
       "coverImage": "/uploads/projects/skillsy-banner.png",
       "gallery": [
@@ -201,16 +202,24 @@
       "demoUrl": "https://skillsy.my.id",
       "githubUrl": "https://github.com/raybunaken/Skillsy",
       "featured": true,
-      "client": "Skillsy",
+      "client": "Personal Project",
       "year": "2026",
       "stats": [
         {
           "label": "Program",
-          "value": "Alibaba Cloud AI"
+          "value": "Alibaba Cloud AI Catalyst"
         },
         {
-          "label": "Hackathon",
-          "value": "Top 480 BI"
+          "label": "Version",
+          "value": "v0.8.0"
+        },
+        {
+          "label": "Architecture",
+          "value": "Local-First, BYOK"
+        },
+        {
+          "label": "Extraction",
+          "value": "0.4s per posting"
         }
       ],
       "createdAt": "2026-11-01T23:26:35.000Z",
