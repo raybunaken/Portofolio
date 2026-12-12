@@ -8,6 +8,7 @@ import { Project } from "@/lib/types";
 interface RoleItem {
   id: string;
   company: string;
+  tabLabel: string;
   roleTitle: string;
   period: string;
   badge: string;
@@ -22,13 +23,14 @@ const ROLES: RoleItem[] = [
   {
     id: "role-99group",
     company: "99 Group (Rumah123.com)",
+    tabLabel: "99 Group",
     roleTitle: "Sales Operations Analyst",
     period: "May 2026 - Present",
     badge: "KPR & Bank and Media",
     whoIAm:
-      "Data analyst first, working as a Sales Operations Analyst in the KPR and Bank and Media division at 99 Group (Rumah123.com). I turn mortgage operations data into dashboards, automation, and applied AI that managers can act on.",
+      "Data analyst first, working as a Sales Operations Analyst in the KPR and Bank and Media division at 99 Group (Rumah123.com). I built the division's data platform from zero, ingestion, warehouse, dashboards, and automation, and I run the mortgage operation on it every day with the KPR manager and the telesales team.",
     roleSummary:
-      "I own executive dashboarding and reporting automation for mortgage operations, and I build the tools the sales team uses every day: the KPI dashboard, the multi-bank partner portal, the property valuation model, KPR calculators, and the WhatsApp outreach tool.",
+      "I own the Mortgage Intelligence Hub end to end, the pipeline and warehouse underneath it, the weekly paid ads lead-quality review, and the tools around it, from the multi-bank partner portal and property valuation model to KPR calculators and WhatsApp outreach.",
     responsibilities: [
       "Built the executive Mortgage KPI dashboard for management: pipeline visibility, lead sources, and conversion gaps.",
       "Automated multi-source reporting with Python, SQL, and Google Apps Script.",
@@ -75,6 +77,7 @@ const ROLES: RoleItem[] = [
   {
     id: "role-skillsy",
     company: "Skillsy (skillsy.my.id)",
+    tabLabel: "Skillsy",
     roleTitle: "Founder & Product Builder",
     period: "2026 - Present",
     badge: "Alibaba Cloud AI Catalyst",
@@ -93,6 +96,7 @@ const ROLES: RoleItem[] = [
   {
     id: "role-sigap",
     company: "Bank Indonesia Hackathon",
+    tabLabel: "BI Hackathon",
     roleTitle: "Team Member, SIGAP Platform",
     period: "2026",
     badge: "Top 480 Semifinalist",
@@ -116,6 +120,7 @@ const ROLES: RoleItem[] = [
   {
     id: "role-ums",
     company: "Universitas Muhammadiyah Surakarta",
+    tabLabel: "UMS",
     roleTitle: "English Tutor",
     period: "Aug 2024 - Aug 2025",
     badge: "Lembaga Bahasa dan Ilmu Pengetahuan Umum",
@@ -132,6 +137,7 @@ const ROLES: RoleItem[] = [
   {
     id: "role-maha-offset",
     company: "Percetakan Maha Offset",
+    tabLabel: "Maha Offset",
     roleTitle: "Data Intern",
     period: "Jan - Feb 2025",
     badge: "Solo Raya",
@@ -186,13 +192,13 @@ export default function RoleExperienceSection({
               key={role.id}
               type="button"
               onClick={() => setActiveId(role.id)}
-              className={`px-4 py-2 rounded-xl text-sm font-medium border transition-all cursor-pointer active:scale-[0.98] ${
+              className={`px-5 py-2 rounded-full whitespace-nowrap text-sm font-medium border transition-all cursor-pointer active:scale-[0.98] ${
                 role.id === activeId
                   ? "bg-zinc-950 text-white border-zinc-950"
                   : "bg-white text-zinc-700 border-zinc-200/90 hover:border-zinc-300"
               }`}
             >
-              {role.company}
+              {role.tabLabel}
             </button>
           ))}
         </div>
