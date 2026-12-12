@@ -73,7 +73,7 @@ export default function Navbar() {
           {/* Actions: Resume, CMS Admin & Contact */}
           <div className="hidden md:flex items-center gap-3">
             <a
-              href="https://drive.google.com/file/d/1FMdt6bH_VMHjKaUQ3736MW0n2QSDb_CF/view?usp=sharing"
+              href="https://drive.google.com/file/d/1aoESBi5kRrSICQFxF3F14563LP9zk6Ak/view?usp=sharing"
               target="_blank"
               rel="noreferrer"
               className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium text-zinc-700 bg-zinc-100 hover:bg-zinc-200/80 border border-zinc-200/90 transition-all"
