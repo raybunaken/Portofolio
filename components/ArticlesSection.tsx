@@ -42,10 +42,10 @@ export default function ArticlesSection({ articles }: ArticlesSectionProps) {
               <span>Editorial Writings & Case Studies</span>
             </div>
             <h2 className="text-3xl sm:text-4xl font-bold text-zinc-950 tracking-tight">
-              Thoughts, Stories & Architecture
+              Articles & Case Studies
             </h2>
             <p className="text-zinc-500 text-sm sm:text-base mt-2 max-w-xl">
-              Deep-dives into web performance, architectural decisions, and modern full-stack development.
+              Notes on data work in a mortgage division, applied AI projects, and what I learned building them.
             </p>
           </div>
 
