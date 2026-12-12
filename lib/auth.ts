@@ -1,15 +1,18 @@
 import { NextRequest } from "next/server";
 
-const DEFAULT_PASSCODE = process.env.ADMIN_PASSCODE || "dzaky123";
+// Fail closed: without ADMIN_PASSCODE set in the environment,
+// no passcode is valid and every admin write is rejected.
+const ADMIN_PASSCODE = process.env.ADMIN_PASSCODE || "";
 
 export function verifyAdmin(request: NextRequest): boolean {
+  if (!ADMIN_PASSCODE) return false;
   const authHeader = request.headers.get("x-admin-key") || request.headers.get("authorization");
   if (!authHeader) return false;
 
   const key = authHeader.replace(/^Bearer\s+/i, "").trim();
-  return key === DEFAULT_PASSCODE;
+  return key.length > 0 && key === ADMIN_PASSCODE;
 }
 
 export function getAdminPasscode(): string {
-  return DEFAULT_PASSCODE;
+  return ADMIN_PASSCODE;
 }
