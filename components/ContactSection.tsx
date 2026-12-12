@@ -1,7 +1,6 @@
 "use client";
 
 import React, { useState } from "react";
-import confetti from "canvas-confetti";
 import { Mail, Send, CheckCircle2, MessageSquare, FileText, ArrowUpRight } from "lucide-react";
 import { GithubIcon, LinkedinIcon, TwitterIcon, InstagramIcon, KaggleIcon } from "@/components/BrandIcons";
 import { Profile } from "@/lib/types";
@@ -17,17 +16,12 @@ export default function ContactSection({ profile }: ContactSectionProps) {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    setLoading(true);
-
-    setTimeout(() => {
-      setLoading(false);
-      setSubmitted(true);
-      confetti({
-        particleCount: 100,
-        spread: 70,
-        origin: { y: 0.6 },
-      });
-    }, 600);
+    const subject = encodeURIComponent(`Portfolio contact from ${formState.name}`);
+    const body = encodeURIComponent(
+      `${formState.message}\n\n---\n${formState.name}\n${formState.email}`
+    );
+    window.location.href = `mailto:${profile.email}?subject=${subject}&body=${body}`;
+    setSubmitted(true);
   };
 
   return (
@@ -45,11 +39,11 @@ export default function ContactSection({ profile }: ContactSectionProps) {
                 </div>
 
                 <h2 className="text-3xl sm:text-4xl font-bold text-zinc-950 tracking-tight leading-tight">
-                  Let’s Build Something Amazing Together.
+                  Let's Talk
                 </h2>
 
                 <p className="text-zinc-600 text-sm sm:text-base mt-4 leading-relaxed">
-                  Have a product idea, looking for an AI engineer or Sales Operations analyst, or want to collaborate on a high-impact project? Drop me a message anytime!
+                  I am open to data analyst and applied AI roles, and to collaboration on data projects. Email is the fastest way to reach me.
                 </p>
 
                 <div className="mt-8 space-y-3">
@@ -150,9 +144,9 @@ export default function ContactSection({ profile }: ContactSectionProps) {
                     <div className="w-12 h-12 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center mb-4">
                       <CheckCircle2 className="w-6 h-6" />
                     </div>
-                    <h3 className="text-xl font-bold text-zinc-950">Message Sent!</h3>
+                    <h3 className="text-xl font-bold text-zinc-950">Opening Your Email App</h3>
                     <p className="text-zinc-600 text-sm mt-2 max-w-xs">
-                      Terima kasih! Pesan kamu sudah terkirim, saya akan segera membalasnya secepat mungkin.
+                      Your message is ready in your email app. Just press send there. If nothing opened, email me directly using the address on the left.
                     </p>
                     <button
                       onClick={() => {
@@ -161,7 +155,7 @@ export default function ContactSection({ profile }: ContactSectionProps) {
                       }}
                       className="mt-6 px-4 py-2 rounded-lg text-xs font-medium bg-zinc-100 hover:bg-zinc-200 text-zinc-800"
                     >
-                      Kirim Pesan Lain
+                      Write Another Message
                     </button>
                   </div>
                 ) : (
@@ -175,7 +169,7 @@ export default function ContactSection({ profile }: ContactSectionProps) {
                         required
                         value={formState.name}
                         onChange={(e) => setFormState({ ...formState, name: e.target.value })}
-                        placeholder="John Doe"
+                        placeholder="Your name"
                         className="w-full px-3.5 py-2.5 rounded-lg border border-zinc-200 bg-white text-sm text-zinc-900 focus:outline-none focus:ring-1 focus:ring-zinc-950 focus:border-zinc-950 transition-all"
                       />
                     </div>
@@ -189,7 +183,7 @@ export default function ContactSection({ profile }: ContactSectionProps) {
                         required
                         value={formState.email}
                         onChange={(e) => setFormState({ ...formState, email: e.target.value })}
-                        placeholder="john@example.com"
+                        placeholder="you@example.com"
                         className="w-full px-3.5 py-2.5 rounded-lg border border-zinc-200 bg-white text-sm text-zinc-900 focus:outline-none focus:ring-1 focus:ring-zinc-950 focus:border-zinc-950 transition-all"
                       />
                     </div>
@@ -203,7 +197,7 @@ export default function ContactSection({ profile }: ContactSectionProps) {
                         rows={4}
                         value={formState.message}
                         onChange={(e) => setFormState({ ...formState, message: e.target.value })}
-                        placeholder="Tell me about your idea or project..."
+                        placeholder="What would you like to discuss?"
                         className="w-full px-3.5 py-2.5 rounded-lg border border-zinc-200 bg-white text-sm text-zinc-900 focus:outline-none focus:ring-1 focus:ring-zinc-950 focus:border-zinc-950 transition-all"
                       />
                     </div>
@@ -214,7 +208,7 @@ export default function ContactSection({ profile }: ContactSectionProps) {
                       className="w-full py-2.5 rounded-xl bg-zinc-950 hover:bg-zinc-800 text-white font-semibold text-sm border border-zinc-950 shadow-xs transition-all hover:scale-[1.01] active:scale-[0.99] flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50"
                     >
                       {loading ? (
-                        <span>Mengirim...</span>
+                        <span>Opening...</span>
                       ) : (
                         <>
                           <span>Send Message</span>
