@@ -36,10 +36,10 @@ export default function ProjectsSection({ projects }: ProjectsSectionProps) {
               <span>Selected Works ({projects.length} Projects)</span>
             </div>
             <h2 className="text-3xl sm:text-4xl font-bold text-zinc-950 tracking-tight">
-              Crafted with Precision
+              Projects
             </h2>
             <p className="text-zinc-500 text-sm sm:text-base mt-2 max-w-xl">
-              Production web applications, full-stack architectures, fintech integrations, and open-source contributions.
+              Data platforms, models, and tools I built at work and on my own, from mortgage operations to open-source projects.
             </p>
           </div>
 
