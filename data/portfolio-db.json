@@ -229,8 +229,10 @@
         "LLM Evaluation",
         "SQL"
       ],
-      "coverImage": "/uploads/projects/mortgage-dashboard-dark.png",
-      "gallery": [],
+      "coverImage": "https://drive.google.com/thumbnail?id=1ce83nUolXS9dfo7VE0E5T6IPlxH6984v&sz=w1600",
+      "gallery": [
+        "https://drive.google.com/thumbnail?id=1ce83nUolXS9dfo7VE0E5T6IPlxH6984v&sz=w1600"
+      ],
       "demoUrl": "https://doi.org/10.34740/kaggle/w/115143",
       "githubUrl": "",
       "featured": true,
