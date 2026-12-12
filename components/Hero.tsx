@@ -136,10 +136,10 @@ export default function Hero({ profile, projects = [] }: HeroProps) {
         </div>
       </div>
 
-      {/* CARD 2: Middle-Left -> SIGAP Platform (Bank Indonesia Hackathon Top 480) */}
+      {/* CARD 2: Middle-Left -> Skillsy origin (Bank Indonesia Hackathon Top 480) */}
       <div className="hidden lg:block absolute -left-6 xl:left-2 2xl:left-6 top-[39%] xl:top-[37%] z-10 transition-all duration-300 hover:scale-105 hover:z-30 animate-float-2">
         <Link
-          href="/project/sigap-bank-indonesia-hackathon"
+          href="/project/skillsy-ai-career-analytics"
           className="block w-76 rounded-2xl p-4 shadow-xs text-zinc-900 bg-white border border-zinc-200/90 -rotate-5 hover:rotate-0 transition-transform group cursor-pointer"
         >
           <div className="flex items-center justify-between mb-2">
@@ -152,16 +152,16 @@ export default function Hero({ profile, projects = [] }: HeroProps) {
           </div>
 
           <h4 className="text-sm font-bold text-zinc-950 group-hover:text-zinc-600 transition-colors">
-            SIGAP: Skill-Gap Analytics
+            Skillsy: From Hackathon to Product
           </h4>
           <p className="text-[11px] text-zinc-500 mb-3 line-clamp-1">
-            Labor market demand clustering and curriculum matching
+            SIGAP skill-gap concept, rebuilt as a working product
           </p>
 
           {/* Skill-gap summary, no invented scores */}
           <div className="space-y-2 p-2.5 bg-zinc-50 rounded-xl border border-zinc-200/70">
             <p className="text-[11px] text-zinc-600 leading-relaxed">
-              Labor market demand mapped to university syllabi, with Python and cloud database integrations for candidate gap scoring.
+              The SIGAP concept reached the Top 480 semifinal. I rebuilt it into Skillsy, an open-source extension with an honesty validator.
             </p>
           </div>
 
