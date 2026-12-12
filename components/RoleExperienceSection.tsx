@@ -28,9 +28,9 @@ const ROLES: RoleItem[] = [
     period: "May 2026 - Present",
     badge: "KPR & Bank and Media",
     whoIAm:
-      "Data analyst first, working as a Sales Operations Analyst in the KPR and Bank and Media division at 99 Group (Rumah123.com). I built the division's data platform from zero, ingestion, warehouse, dashboards, and automation, and I run the mortgage operation on it every day with the KPR manager and the telesales team. I work AI-augmented by design: I own the problem definition, data logic, and validation, and use agentic coding tools to implement at a pace that lets one analyst cover data engineering, BI, and applied AI for the division.",
+      "I work as a Sales Operations Analyst in the KPR and Bank and Media division at 99 Group (Rumah123.com). I built the division's data platform from zero, ingestion, warehouse, dashboards, and automation, and I run the mortgage operation on it every day with the KPR manager and the telesales team. I use agentic coding tools in my daily work. I define the problem, the data logic, and the validation, and the tools help me build fast enough that one analyst can cover data engineering, BI, and applied AI for the division.",
     roleSummary:
-      "I own the Mortgage Intelligence Hub end to end, the pipeline and warehouse underneath it, the weekly paid ads lead-quality review, and the tools around it, from the multi-bank partner portal and property valuation model to KPR calculators and WhatsApp outreach.",
+      "I run the Mortgage Intelligence Hub, the pipeline and warehouse under it, the weekly paid ads lead-quality review, and the tools around it, from the multi-bank partner portal and property valuation model to KPR calculators and WhatsApp outreach.",
     responsibilities: [
       "Built the executive Mortgage KPI dashboard for management: pipeline visibility, lead sources, and conversion gaps.",
       "Automated multi-source reporting with Python, SQL, and Google Apps Script.",
@@ -40,7 +40,7 @@ const ROLES: RoleItem[] = [
       "Worked with AI Engineers to evaluate AI Voice Call, Chatbot, and internal CRM enhancements.",
       "Ran FY2027 full-year target forecasting: decomposed the target into required lead volume per source and built scenarios that finance and management refined into the final plan.",
       "Built a leads aging model that accounts for different time-to-akad by source, so pipeline forecasts reflect when each source actually converts. It held up against actual conversions.",
-      "Embedded agentic AI tools into the team's workflow, raising what a small team can ship without adding headcount.",
+      "Brought agentic AI tools into the team's daily workflow, so a small team can build more without adding people.",
     ],
     accomplishments: [
       {
