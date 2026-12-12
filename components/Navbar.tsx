@@ -83,14 +83,6 @@ export default function Navbar() {
             </a>
 
             <Link
-              href="/admin"
-              className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs font-medium text-zinc-700 bg-zinc-100 hover:bg-zinc-200/80 border border-zinc-200/90 transition-all"
-            >
-              <Shield className="w-3.5 h-3.5 text-zinc-700" />
-              <span>Admin CMS</span>
-            </Link>
-
-            <Link
               href="/#contact"
               className="flex items-center gap-1.5 px-4 py-1.5 rounded-xl text-xs font-semibold text-white bg-zinc-950 hover:bg-zinc-800 border border-zinc-950 shadow-xs transition-all hover:scale-[1.02] active:scale-[0.98]"
             >
@@ -101,12 +93,6 @@ export default function Navbar() {
 
           {/* Mobile menu button */}
           <div className="flex items-center gap-2 md:hidden">
-            <Link
-              href="/admin"
-              className="px-3 py-1.5 rounded-lg text-xs font-medium text-zinc-800 bg-zinc-100 border border-zinc-200"
-            >
-              CMS
-            </Link>
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               className="p-2 rounded-xl text-zinc-700 hover:bg-zinc-100 transition-colors"
@@ -158,13 +144,6 @@ export default function Navbar() {
               Contact
             </Link>
             <div className="pt-4 border-t border-zinc-100 flex flex-col gap-3">
-              <Link
-                href="/admin"
-                onClick={() => setMobileMenuOpen(false)}
-                className="w-full text-center py-2.5 rounded-xl text-sm font-medium text-zinc-800 bg-zinc-100 border border-zinc-200"
-              >
-                Admin CMS Studio
-              </Link>
               <Link
                 href="/#contact"
                 onClick={() => setMobileMenuOpen(false)}

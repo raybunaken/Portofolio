@@ -161,7 +161,7 @@ export default function Hero({ profile, projects = [] }: HeroProps) {
           {/* Skill-gap summary, no invented scores */}
           <div className="space-y-2 p-2.5 bg-zinc-50 rounded-xl border border-zinc-200/70">
             <p className="text-[11px] text-zinc-600 leading-relaxed">
-              The SIGAP concept reached the Top 480 semifinal. I rebuilt it into Skillsy, an open-source extension with an honesty validator.
+              The SIGAP concept reached the Top 480 semifinal. I rebuilt it into Skillsy, an open-source extension that drafts your CV and cover letter.
             </p>
           </div>
 
@@ -243,24 +243,24 @@ export default function Hero({ profile, projects = [] }: HeroProps) {
       {/* CARD 4: Bottom-Center -> Sales Operations and Telephony 3CX Audio Waveform Widget */}
       <div className="hidden lg:block absolute left-1/2 -translate-x-1/2 bottom-[1.5%] xl:bottom-[2.5%] z-20 transition-all duration-300 hover:scale-105 hover:z-30 animate-float-1">
         <Link
-          href="/project/mortgage-intelligence-hub"
+          href="/article/why-january-leads-akad-in-march"
           className="block w-96 glass-card rounded-2xl p-4 shadow-xs border border-zinc-200/90 group hover:border-zinc-300 transition-all bg-white/95"
         >
           <div className="flex items-center justify-between mb-2">
             <span className="text-[11px] font-medium text-zinc-600 flex items-center gap-1.5">
               <Radio className="w-3.5 h-3.5 text-emerald-600 animate-pulse" />
-              <span>Sales Operations Telemetry</span>
+              <span>Leads Aging Forecast</span>
             </span>
             <span className="text-[10px] font-mono font-medium text-zinc-700 bg-zinc-100 px-2 py-0.5 rounded-md border border-zinc-200/60">
-              3CX PBX Active
+              Cohort Matrix
             </span>
           </div>
 
           {/* BoardUI Audio Waveform and CDR Frequency Bars */}
           <div className="p-3 bg-zinc-50 rounded-xl border border-zinc-200/70 mb-2">
             <div className="flex items-center justify-between text-[11px] mb-2 font-mono">
-              <span className="text-zinc-800 font-semibold">CDR Ingestion</span>
-              <span className="text-emerald-700 font-semibold">Automated Call Tagging</span>
+              <span className="text-zinc-800 font-semibold">Intake Month</span>
+              <span className="text-emerald-700 font-semibold">Harvest M+1 to M+3</span>
             </div>
 
             {/* Waveform Equalizer Bars */}
@@ -280,8 +280,8 @@ export default function Hero({ profile, projects = [] }: HeroProps) {
           </div>
 
           <div className="flex items-center justify-between text-[11px] text-zinc-600 font-mono">
-            <span>Google Apps Script Automation</span>
-            <span className="font-semibold text-zinc-950 group-hover:underline">Inspect Architecture &rarr;</span>
+            <span>Forecasting, KPR Division</span>
+            <span className="font-semibold text-zinc-950 group-hover:underline">Read the Story &rarr;</span>
           </div>
         </Link>
       </div>
@@ -444,7 +444,7 @@ export default function Hero({ profile, projects = [] }: HeroProps) {
             href="#projects"
             className="px-6 py-3 rounded-xl text-sm font-semibold text-white bg-zinc-950 hover:bg-zinc-800 border border-zinc-950 shadow-xs hover:shadow transition-all flex items-center gap-2 cursor-pointer active:scale-[0.98]"
           >
-            <span>Explore 8 Projects</span>
+            <span>Explore 7 Projects</span>
             <ArrowRight className="w-4 h-4" />
           </Link>
 
