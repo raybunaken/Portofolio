@@ -28,7 +28,7 @@ const ROLES: RoleItem[] = [
     period: "May 2026 - Present",
     badge: "KPR & Bank and Media",
     whoIAm:
-      "Data analyst first, working as a Sales Operations Analyst in the KPR and Bank and Media division at 99 Group (Rumah123.com). I built the division's data platform from zero, ingestion, warehouse, dashboards, and automation, and I run the mortgage operation on it every day with the KPR manager and the telesales team.",
+      "Data analyst first, working as a Sales Operations Analyst in the KPR and Bank and Media division at 99 Group (Rumah123.com). I built the division's data platform from zero, ingestion, warehouse, dashboards, and automation, and I run the mortgage operation on it every day with the KPR manager and the telesales team. I work AI-augmented by design: I own the problem definition, data logic, and validation, and use agentic coding tools to implement at a pace that lets one analyst cover data engineering, BI, and applied AI for the division.",
     roleSummary:
       "I own the Mortgage Intelligence Hub end to end, the pipeline and warehouse underneath it, the weekly paid ads lead-quality review, and the tools around it, from the multi-bank partner portal and property valuation model to KPR calculators and WhatsApp outreach.",
     responsibilities: [
@@ -38,7 +38,9 @@ const ROLES: RoleItem[] = [
       "Built a LightGBM property AVM trained on 2M+ listings cleaned with multi-tier cleaning, error rate below 19%.",
       "Built custom KPR calculators and an automated WhatsApp outreach tool to prevent lead drop-off.",
       "Worked with AI Engineers to evaluate AI Voice Call, Chatbot, and internal CRM enhancements.",
-      "Ran FY2027 full-year target forecasting and capacity bottleneck analysis, aligning requirements across Product, Marketing, and AI Engineering.",
+      "Ran FY2027 full-year target forecasting: decomposed the target into required lead volume per source and built scenarios that finance and management refined into the final plan.",
+      "Built a leads aging model that accounts for different time-to-akad by source, so pipeline forecasts reflect when each source actually converts. It held up against actual conversions.",
+      "Embedded agentic AI tools into the team's workflow, raising what a small team can ship without adding headcount.",
     ],
     accomplishments: [
       {
@@ -63,13 +65,13 @@ const ROLES: RoleItem[] = [
       },
       {
         metric: "IDR 30M",
-        label: "Operational Budget Saved",
-        detail: "Per semester, from FY2027 forecasting and capacity analysis.",
+        label: "Paid Ads Budget Saved",
+        detail: "Per semester, by reallocating paid lead spend based on source-level forecast and lead quality.",
       },
       {
         metric: "25%",
         label: "Operational SLA Faster",
-        detail: "From FY2027 forecasting and capacity bottleneck analysis.",
+        detail: "Telesales follow-up SLA monitored daily in the Mortgage Intelligence Hub.",
       },
     ],
     projectIds: ["proj-mortgage-hub", "proj-avm-portal"],
