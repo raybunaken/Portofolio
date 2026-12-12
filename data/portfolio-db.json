@@ -195,7 +195,7 @@
       "slug": "skillsy-ai-career-analytics",
       "title": "Skillsy (skillsy.my.id) - AI Career Copilot Browser Extension",
       "summary": "An open-source browser extension I built to tailor job applications honestly. It reads a job posting from the active tab, audits skill gaps against a structured profile, and generates a one-page A4 CV, cover letter, and recruiter note, with a validator that flags any metric or skill not found in the profile.",
-      "content": "Skillsy started from a problem I had myself. Tailoring a CV for every job posting is slow, and most AI tools make it worse by inventing experience you do not have. So I built an open-source browser extension that reads a job posting straight from the tab you are on, whether that is LinkedIn, JobStreet, Glints, or Kalibrr, and drafts a one-page A4 CV, a cover letter, and a short recruiter note matched to that posting.\n\nThe core of the project is honesty. Your profile is stored as structured data and treated as the single source of truth. The model is instructed to use only facts from that profile, and after generation a validator checks every metric and skill in the output against the profile, flagging anything it cannot find. When a posting asks for something your profile does not cover, Skillsy asks you about it in a short gap interview instead of quietly claiming it, then saves your answer so future applications can use it.\n\nEverything runs local-first in the browser. The CV is parsed on your own machine, the profile lives in browser storage, and the extension works with your own API key, so there is no account and no remote database holding your data. Skillsy is at version 0.8.0, runs on Chrome, Edge, Brave, and Arc, and is supported by the Alibaba Cloud AI Catalyst program.",
+      "content": "Skillsy grew out of SIGAP, a labor market skill-gap concept I took to the Top 480 semifinal of the Bank Indonesia Hackathon. Instead of leaving it as a pitch deck, I rebuilt the idea into a working product. It also started from a problem I had myself. Tailoring a CV for every job posting is slow, and most AI tools make it worse by inventing experience you do not have. So I built an open-source browser extension that reads a job posting straight from the tab you are on, whether that is LinkedIn, JobStreet, Glints, or Kalibrr, and drafts a one-page A4 CV, a cover letter, and a short recruiter note matched to that posting.\n\nThe core of the project is honesty. Your profile is stored as structured data and treated as the single source of truth. The model is instructed to use only facts from that profile, and after generation a validator checks every metric and skill in the output against the profile, flagging anything it cannot find. When a posting asks for something your profile does not cover, Skillsy asks you about it in a short gap interview instead of quietly claiming it, then saves your answer so future applications can use it.\n\nEverything runs local-first in the browser. The CV is parsed on your own machine, the profile lives in browser storage, and the extension works with your own API key, so there is no account and no remote database holding your data. Skillsy is at version 0.8.0, runs on Chrome, Edge, Brave, and Arc, and is supported by the Alibaba Cloud AI Catalyst program.",
       "category": "Applied AI",
       "tags": [
         "Browser Extension",
@@ -343,35 +343,6 @@
         {
           "label": "Models",
           "value": "XGBoost, Random Forest"
-        }
-      ],
-      "createdAt": "2026-11-01T23:26:35.000Z",
-      "updatedAt": "2026-11-01T23:26:35.000Z"
-    },
-    {
-      "id": "proj-sigap",
-      "slug": "sigap-bank-indonesia-hackathon",
-      "title": "SIGAP Platform - Labor Market Skill-Gap Analysis (Bank Indonesia Hackathon)",
-      "summary": "Top 480, Bank Indonesia Hackathon 2026. Skill-gap analytics connecting industry demand with personalized learning paths.",
-      "content": "# SIGAP Platform - Bank Indonesia Hackathon 2026\n\n**Top 480 Semifinalist**\n\n## Overview\nSIGAP connects Indonesian labor market requirements with individual higher-education curricula and personalized upskilling pathways.\n\n## Key Deliverables\n- Built labor-market skill taxonomy mapping real-time job vacancy demands against university syllabi.\n- Implemented Python and cloud database integrations for candidate gap scoring.\n\n## Official Presentation Deck\n- **Google Drive Presentation (PPT)**: [View Document (Drive)](https://drive.google.com/file/d/15L8yZNyHnuaHhie0Ada8X6Iho36uzN8Q/view?usp=sharing)",
-      "category": "Data Analytics",
-      "tags": [
-        "Python",
-        "Skill-Gap Analysis"
-      ],
-      "coverImage": "/uploads/projects/sigap-hackathon.png",
-      "gallery": [
-        "/uploads/projects/sigap-hackathon.png"
-      ],
-      "demoUrl": "https://drive.google.com/file/d/15L8yZNyHnuaHhie0Ada8X6Iho36uzN8Q/view?usp=sharing",
-      "githubUrl": "",
-      "featured": true,
-      "client": "Bank Indonesia Hackathon",
-      "year": "2026",
-      "stats": [
-        {
-          "label": "Hackathon Rank",
-          "value": "Top 480"
         }
       ],
       "createdAt": "2026-11-01T23:26:35.000Z",
