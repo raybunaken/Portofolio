@@ -21,7 +21,7 @@ const SKILL_GROUPS: { label: string; skills: string[] }[] = [
   },
   {
     label: "Cloud & Databases",
-    skills: ["Alibaba Cloud", "GCP", "Neon Postgres", "Firebase", "Git / GitHub"],
+    skills: ["Alibaba Cloud", "GCP", "Neon Postgres", "Supabase", "Firebase", "Git / GitHub"],
   },
 ];
 

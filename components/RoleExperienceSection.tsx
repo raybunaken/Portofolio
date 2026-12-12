@@ -226,26 +226,26 @@ export default function RoleExperienceSection({
           </div>
 
           <div className="mb-8">
-            <p className="text-[11px] font-semibold uppercase tracking-wider text-zinc-500 mb-2">
+            <p className="text-xs font-semibold uppercase tracking-wider text-zinc-500 mb-2">
               Who I Was In This Role
             </p>
-            <p className="text-sm sm:text-base text-zinc-700 leading-relaxed">
+            <p className="text-base sm:text-lg text-zinc-800 leading-relaxed">
               {activeRole.whoIAm}
             </p>
-            <p className="text-sm sm:text-base text-zinc-600 leading-relaxed mt-3">
+            <p className="text-base sm:text-lg text-zinc-700 leading-relaxed mt-3">
               {activeRole.roleSummary}
             </p>
           </div>
 
           <div className="mb-8">
-            <p className="text-[11px] font-semibold uppercase tracking-wider text-zinc-500 mb-3">
+            <p className="text-xs font-semibold uppercase tracking-wider text-zinc-500 mb-3">
               What I Owned &amp; Executed
             </p>
             <ul className="space-y-2.5">
               {activeRole.responsibilities.map((item) => (
                 <li
                   key={item}
-                  className="flex items-start gap-2.5 text-sm text-zinc-700 leading-relaxed"
+                  className="flex items-start gap-2.5 text-base text-zinc-800 leading-relaxed"
                 >
                   <span className="mt-2 w-1.5 h-1.5 rounded-full bg-zinc-950 shrink-0" />
                   <span>{item}</span>
@@ -256,7 +256,7 @@ export default function RoleExperienceSection({
 
           {activeRole.accomplishments.length > 0 && (
             <div className="mb-8">
-              <p className="text-[11px] font-semibold uppercase tracking-wider text-zinc-500 mb-3">
+              <p className="text-xs font-semibold uppercase tracking-wider text-zinc-500 mb-3">
                 Key Accomplishments
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -268,10 +268,10 @@ export default function RoleExperienceSection({
                     <div className="text-2xl font-bold text-zinc-950 tracking-tight font-mono">
                       {item.metric}
                     </div>
-                    <div className="text-xs font-semibold text-zinc-900 mt-1">
+                    <div className="text-sm font-semibold text-zinc-900 mt-1">
                       {item.label}
                     </div>
-                    <p className="text-xs text-zinc-500 leading-relaxed mt-1">
+                    <p className="text-sm text-zinc-600 leading-relaxed mt-1">
                       {item.detail}
                     </p>
                   </div>
@@ -282,7 +282,7 @@ export default function RoleExperienceSection({
 
           {linkedProjects.length > 0 && (
             <div>
-              <p className="text-[11px] font-semibold uppercase tracking-wider text-zinc-500 mb-3">
+              <p className="text-xs font-semibold uppercase tracking-wider text-zinc-500 mb-3">
                 Linked Portfolio Work
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
