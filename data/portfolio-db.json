@@ -3,7 +3,7 @@
     "name": "Dzaky Rayssa Buntoro",
     "role": "Data Analyst | AI Automation & Applied AI",
     "headline": "Data Analyst turning mortgage operations data into dashboards, automation, and applied AI that managers can act on.",
-    "bio": "Informatics Engineering graduate from Universitas Muhammadiyah Surakarta. Sales Operations Analyst at 99 Group (Rumah123.com) in the KPR and Bank and Media division. I work as a data analyst first: executive dashboards, data automation, and applied AI workflows for mortgage operations. Founder of Skillsy, Alibaba Cloud AI Catalyst Program Cohort.",
+    "bio": "Informatics Engineering graduate from Universitas Muhammadiyah Surakarta. Sales Operations Analyst at 99 Group (Rumah123.com) in the KPR and Bank and Media division. I work as a data analyst first: executive dashboards, data automation, and applied AI workflows for mortgage operations. I also build Skillsy, an open-source AI career copilot browser extension supported by the Alibaba Cloud AI Catalyst program.",
     "avatar": "https://raw.githubusercontent.com/raybunaken/Ray-Porto/main/public/dzaky_pp.jpg",
     "statusBadge": "Alibaba Cloud AI Catalyst | 99 Group (Rumah123)",
     "location": "South Jakarta, Indonesia",
@@ -195,9 +195,9 @@
         "Prompt Engineering",
         "Alibaba Cloud"
       ],
-      "coverImage": "/uploads/projects/skillsy-banner.png",
+      "coverImage": "https://drive.google.com/thumbnail?id=1C7d4VjqtdTYJTYBulUwDPdQUTBr3g51y&sz=w1600",
       "gallery": [
-        "/uploads/projects/skillsy-banner.png"
+        "https://drive.google.com/thumbnail?id=1C7d4VjqtdTYJTYBulUwDPdQUTBr3g51y&sz=w1600"
       ],
       "demoUrl": "https://skillsy.my.id",
       "githubUrl": "https://github.com/raybunaken/Skillsy",

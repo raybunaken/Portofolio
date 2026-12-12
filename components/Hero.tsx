@@ -294,7 +294,7 @@ export default function Hero({ profile, projects = [] }: HeroProps) {
         >
           <div className="relative h-28 bg-zinc-950 overflow-hidden">
             <img
-              src="/uploads/projects/skillsy-banner.png"
+              src="https://drive.google.com/thumbnail?id=1C7d4VjqtdTYJTYBulUwDPdQUTBr3g51y&sz=w1600"
               alt="Skillsy Preview"
               className="w-full h-full object-cover opacity-85 group-hover:scale-105 transition-transform duration-500"
             />
@@ -306,7 +306,7 @@ export default function Hero({ profile, projects = [] }: HeroProps) {
             </div>
             <div className="absolute bottom-2.5 left-3.5 right-3.5 text-white">
               <span className="text-[10px] uppercase tracking-wider font-mono text-zinc-300">
-                Founder
+                Personal Project
               </span>
               <h4 className="text-xs font-bold truncate">Skillsy (skillsy.my.id)</h4>
             </div>
@@ -319,13 +319,13 @@ export default function Hero({ profile, projects = [] }: HeroProps) {
                 AI
               </div>
               <div className="min-w-0 flex-1">
-                <p className="text-xs font-bold text-zinc-950">Explainable Skill Score</p>
-                <p className="text-[10px] text-zinc-500 truncate">Knowledge Base vs Black-Box</p>
+                <p className="text-xs font-bold text-zinc-950">Honesty Validator</p>
+                <p className="text-[10px] text-zinc-500 truncate">Flags unverified metrics and skills</p>
               </div>
             </div>
 
             <div className="mt-3 pt-2.5 border-t border-zinc-100 flex items-center justify-between text-xs">
-              <span className="text-zinc-500 text-[11px] font-mono">BI Hackathon Top 480</span>
+              <span className="text-zinc-500 text-[11px] font-mono">Open Source, v0.8.0</span>
               <span className="font-semibold text-zinc-950 group-hover:underline flex items-center gap-1 text-[11px]">
                 <span>Case Study</span>
                 <ExternalLink className="w-3 h-3" />
