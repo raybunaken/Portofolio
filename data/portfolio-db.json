@@ -265,7 +265,7 @@
       "slug": "aspect-based-sentiment-analysis",
       "title": "Business Intelligence Dashboard for Google Maps Review Sentiment (ABSA)",
       "summary": "Undergraduate thesis at Universitas Muhammadiyah Surakarta, 2026. A business intelligence dashboard that collects Google Maps reviews with Playwright, extracts aspects with the Gemini API, and classifies sentiment per aspect with Indo-RoBERTa.",
-      "content": "My undergraduate thesis at Universitas Muhammadiyah Surakarta, completed in 2026, is a business intelligence dashboard for sentiment analysis and topic extraction from Google Maps reviews. The original title is Rancang Bangun Dashboard Intelijen Bisnis untuk Analisis Sentimen dan Ekstraksi Topik dari Ulasan Google Maps Menggunakan Deep Learning.\n\nBusinesses sit on thousands of Google Maps reviews but rarely read them systematically, and a single star rating hides what customers actually praise or complain about. I built an end-to-end pipeline that collects reviews with Python and Playwright, extracts the aspects customers talk about using the Gemini API, and classifies sentiment per aspect with Indo-RoBERTa, an Indonesian language model, so the output is not just positive or negative overall but which part of the business drives each reaction.\n\nThe dashboard turns that into visual topic reporting, surfacing recurring pain points and strengths a business owner can act on.",
+      "content": "My undergraduate thesis at Universitas Muhammadiyah Surakarta, completed in 2026, is a business intelligence dashboard for sentiment analysis and topic extraction from Google Maps reviews. The original title is Rancang Bangun Dashboard Intelijen Bisnis untuk Analisis Sentimen dan Ekstraksi Topik dari Ulasan Google Maps Menggunakan Deep Learning.\n\nBusinesses sit on thousands of Google Maps reviews but rarely read them systematically, and a single star rating hides what customers actually praise or complain about. I built an end-to-end pipeline that collects reviews with Python and Playwright, extracts the aspects customers talk about using the Gemini API, and classifies sentiment per aspect with Indo-RoBERTa, an Indonesian language model, so the output is not just positive or negative overall but which part of the business drives each reaction.\n\nThe dashboard turns that into visual topic reporting, surfacing recurring pain points and strengths a business owner can act on. The full thesis document is available [on Google Drive](https://drive.google.com/file/d/1Q9UqH8btzLpFfTuZtz6UNhetArDF6lH-/view?usp=sharing).",
       "category": "AI & NLP",
       "tags": [
         "Indo-RoBERTa",
@@ -277,7 +277,7 @@
       "gallery": [
         "/uploads/projects/thesis-skripsi.png"
       ],
-      "demoUrl": "",
+      "demoUrl": "https://drive.google.com/file/d/1Q9UqH8btzLpFfTuZtz6UNhetArDF6lH-/view?usp=sharing",
       "githubUrl": "",
       "featured": true,
       "client": "Universitas Muhammadiyah Surakarta",
