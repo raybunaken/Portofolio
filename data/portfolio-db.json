@@ -380,32 +380,44 @@
     {
       "id": "proj-maha-offset",
       "slug": "maha-offset-expansion-dashboard",
-      "title": "Market Research and Data Processing - Percetakan Maha Offset",
-      "summary": "Data Intern at Percetakan Maha Offset, January to February 2025. Market research and data processing in Solo Raya.",
-      "content": "# Market Research and Data Processing - Percetakan Maha Offset\n\n**Data Intern at Percetakan Maha Offset (January-February 2025)**\n\n## What I Did\n- Conducted market research in Solo Raya.\n- Processed data to support marketing and business decisions.",
-      "category": "Market Intelligence",
+      "title": "Customer Segmentation and Lead Generation Dashboard - Percetakan Maha Offset",
+      "summary": "Data intern at Percetakan Maha Offset in Sukoharjo, 2025. I segmented the printing company's customers with K-Means clustering on Recency and Monetary features, published as first author in the Krepa journal, and built a sales lead generation dashboard that maps reseller prospects across Solo Raya.",
+      "content": "Percetakan Maha Offset is a small printing business in Sukoharjo, and like most small businesses it ran marketing on gut feeling. Resellers were found manually through maps, contact numbers collected one by one, and every customer got the same treatment because nobody had ever looked at the transaction history as data. I joined as a data intern in 2025 for my Praktik Kerja Nyata placement and worked on both sides of that problem.\n\nFor the existing customers, I turned historical transactions into Recency and Monetary features and ran K-Means clustering, choosing the cluster count with the Elbow Method. Four segments came out clearly: high-value customers, active and potential customers, regular customers, and inactive customers. That gave the business a practical way to move from mass marketing to targeted marketing, treating each segment differently instead of blasting everyone with the same offer. The work was published in June 2025 in Krepa, Kreativitas Pada Abdimas, Vol 6 No 2, with me as first author alongside three co-authors from Universitas Muhammadiyah Surakarta.\n\nFor new resellers, I built a sales lead generation dashboard with deliberately simple tools: Instant Data Scraper for automated collection, Google Sheets for organizing the leads, and Looker Studio for visualization. The dashboard maps reseller prospects across Solo Raya as a heatmap, shows which print shops already offer banner printing and which own a banner machine, and tracks outreach responses from interested to not interested. The point was never a complex system. It was showing a non-technical owner that simple automation and structured data make the same manual process faster, more organized, and easier to act on.\n\nThe dashboard write-up is available as a [project document](https://docs.google.com/document/d/1WBRkdHvbw0xzI5OGbJKBgTIpIUx6VSA3ZOVtO8KVenA/edit?usp=sharing).",
+      "category": "Data Analytics",
       "tags": [
-        "Market Research",
-        "Data Processing"
+        "K-Means Clustering",
+        "Customer Segmentation",
+        "Looker Studio",
+        "Google Sheets",
+        "Market Research"
       ],
-      "coverImage": "/uploads/projects/mahaoffset-kmeans.png",
+      "coverImage": "https://drive.google.com/thumbnail?id=1KZfOgRpy0_5je_3P234LEgt-P6TJp2GL&sz=w1600",
       "gallery": [
+        "https://drive.google.com/thumbnail?id=1KZfOgRpy0_5je_3P234LEgt-P6TJp2GL&sz=w1600",
         "/uploads/projects/mahaoffset-kmeans.png",
         "/uploads/projects/mahaoffset-certificate.png"
       ],
-      "demoUrl": "",
+      "demoUrl": "https://docs.google.com/document/d/1WBRkdHvbw0xzI5OGbJKBgTIpIUx6VSA3ZOVtO8KVenA/edit?usp=sharing",
       "githubUrl": "",
       "featured": true,
       "client": "Percetakan Maha Offset",
       "year": "2025",
       "stats": [
         {
-          "label": "Role",
-          "value": "Data Intern"
+          "label": "Publication",
+          "value": "Krepa Journal, 2025"
         },
         {
-          "label": "Period",
-          "value": "Jan-Feb 2025"
+          "label": "Segments Found",
+          "value": "4"
+        },
+        {
+          "label": "Dashboard",
+          "value": "Looker Studio"
+        },
+        {
+          "label": "Role",
+          "value": "Data Intern"
         }
       ],
       "createdAt": "2026-11-01T23:26:35.000Z",
