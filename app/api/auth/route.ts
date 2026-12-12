@@ -6,7 +6,7 @@ export async function POST(request: NextRequest) {
     const { passcode } = await request.json();
     const correctPasscode = getAdminPasscode();
 
-    if (passcode === correctPasscode) {
+    if (correctPasscode && typeof passcode === "string" && passcode.length > 0 && passcode === correctPasscode) {
       return NextResponse.json({ success: true, message: "Authenticated successfully" });
     } else {
       return NextResponse.json({ success: false, error: "Passcode salah! Silakan coba lagi." }, { status: 401 });
