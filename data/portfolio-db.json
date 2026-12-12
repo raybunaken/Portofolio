@@ -14,20 +14,20 @@
     "driveFolderUrl": "https://drive.google.com/drive/folders/1uKGvF30uoCoSe8vA7UP3oXcdq2jf2i3O?usp=sharing",
     "stats": [
       {
-        "label": "Alibaba Cloud AI Catalyst Credit",
-        "value": "$200"
+        "label": "Alibaba Cloud AI Catalyst",
+        "value": "Sponsored"
       },
       {
         "label": "Published Papers",
         "value": "2"
       },
       {
-        "label": "Skillsy, Open Source and Live",
-        "value": "v0.8.0"
+        "label": "Open Source Project Running",
+        "value": "1"
       },
       {
-        "label": "Analyst Running Division Data",
-        "value": "1"
+        "label": "Informatics Graduate, UMS",
+        "value": "2026"
       }
     ],
     "featuredTech": [
@@ -195,7 +195,7 @@
       "slug": "skillsy-ai-career-analytics",
       "title": "Skillsy (skillsy.my.id) - AI Career Copilot Browser Extension",
       "summary": "An open-source browser extension I built to tailor job applications. It reads a job posting from the active tab on LinkedIn, JobStreet, Glints, or Kalibrr, compares it against a structured profile, and generates a one-page A4 CV, cover letter, and recruiter note. Everything runs local-first in the browser, with your own API key and no account.",
-      "content": "Skillsy grew out of SIGAP, a career intelligence and ATS gap analyzer I took to the Top 480 semifinal of the Bank Indonesia Hackathon. The first version was a Chrome extension with a Python FastAPI backend. It scored CVs against job postings using a skill knowledge base, synonym mapping, and transferable skill groups. The score was deterministic, but it was also rigid. A percentage does not tell you what to fix, and pushing users to add skills they do not have helps nobody. Instead of leaving it as a pitch deck, I rebuilt the idea into a working product. It also started from a problem I had myself. Tailoring a CV for every job posting is slow, and most AI tools make it worse by inventing experience you do not have. So I built an open-source browser extension that reads a job posting straight from the tab you are on, whether that is LinkedIn, JobStreet, Glints, or Kalibrr, and drafts a one-page A4 CV, a cover letter, and a short recruiter note matched to that posting.\n\nYour profile is stored as structured data and treated as the source the model is allowed to use. After generation, a validator checks every metric and skill in the output against that profile and flags anything it cannot find, so you see the weak spots before you send anything. When a posting asks for something your profile does not cover, Skillsy asks you about it in a short gap interview instead of quietly claiming it, then saves your answer so future applications can use it.\n\nEverything runs local-first in the browser. The CV is parsed on your own machine, the profile lives in browser storage, and the extension works with your own API key, so there is no account and no remote database holding your data. Skillsy is at version 0.8.0, runs on Chrome, Edge, Brave, and Arc, and is supported by the Alibaba Cloud AI Catalyst program, which granted $200 in Model Studio credit for the project.",
+      "content": "Skillsy grew out of SIGAP, a career intelligence and ATS gap analyzer I took to the Top 480 semifinal of the Bank Indonesia Hackathon. The first version was a Chrome extension with a Python FastAPI backend. It scored CVs against job postings using a skill knowledge base, synonym mapping, and transferable skill groups. The score was deterministic, but it was also rigid. A percentage does not tell you what to fix, and pushing users to add skills they do not have helps nobody. Instead of leaving it as a pitch deck, I rebuilt the idea into a working product. It also started from a problem I had myself. Tailoring a CV for every job posting is slow, and most AI tools make it worse by inventing experience you do not have. So I built an open-source browser extension that reads a job posting straight from the tab you are on, whether that is LinkedIn, JobStreet, Glints, or Kalibrr, and drafts a one-page A4 CV, a cover letter, and a short recruiter note matched to that posting.\n\nYour profile is stored as structured data and treated as the source the model is allowed to use. After generation, a validator checks every metric and skill in the output against that profile and flags anything it cannot find, so you see the weak spots before you send anything. When a posting asks for something your profile does not cover, Skillsy asks you about it in a short gap interview instead of quietly claiming it, then saves your answer so future applications can use it.\n\nEverything runs local-first in the browser. The CV is parsed on your own machine, the profile lives in browser storage, and the extension works with your own API key, so there is no account and no remote database holding your data. Skillsy is at version 0.8.0, runs on Chrome, Edge, Brave, and Arc, and is supported by the Alibaba Cloud AI Catalyst program, which sponsored the project with Model Studio credit.",
       "category": "Applied AI",
       "tags": [
         "Browser Extension",
