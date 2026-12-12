@@ -445,6 +445,30 @@
       "claps": 0,
       "createdAt": "2026-12-12T00:00:00.000Z",
       "updatedAt": "2026-12-12T00:00:00.000Z"
+    },
+    {
+      "id": "art-alibaba-catalyst",
+      "slug": "how-skillsy-got-into-alibaba-ai-catalyst",
+      "title": "How Skillsy Got Into the Alibaba Cloud AI Catalyst Program",
+      "excerpt": "I applied with a small open-source browser extension and a form. This is how the acceptance went, what the sponsorship actually gives me, and what has not happened yet.",
+      "content": "Skillsy is a small open-source browser extension I built for myself. It reads a job posting from the tab you are on and drafts a one-page CV, a cover letter, and a short recruiter note from your own profile data. It runs local-first, with your own API key, and there is no account and no server holding your data. I did not expect a cloud provider to care about it. Then I applied to the Alibaba Cloud AI Catalyst program, and it got accepted.\n\n## How it happened\n\nThe application was a form. I described the project, what it does, which models it uses, and where it was going. No pitch deck, no interview at that stage. I submitted it and went back to work.\n\nOn 30 October, an email arrived from a dedicated service manager at Alibaba Cloud. The application was approved. The program sponsors the project with Model Studio credit, the API platform behind Qwen models, with no commitment attached to the first part. There are larger tiers after that, tied to spending. As a solo builder, the no-commitment part was the part that mattered to me. I was not going to spend money to unlock credit.\n\n![The approval email. Amounts and addresses blurred](https://drive.google.com/thumbnail?id=1xbfj5VBgeUgXeIytWmhuuER7WfGCN3JE&sz=w1600)\n\nAfter the approval, I talked with the service manager about next steps. She asked about the project, my current model usage, which providers I was using, and how I preferred to be contacted. It felt less like winning a prize and more like being onboarded as a small customer they wanted to grow with.\n\n## What the sponsorship actually does\n\nSkillsy works with your own API key, so the sponsorship does not change what users pay. What it changes is my side. Testing prompts, checking output quality across models, and running evaluations all cost API calls. Before this, every experiment came out of my own pocket, so I tested less than I should have. With Model Studio credit, I can run Qwen models through the same workflows users run and see where the output breaks.\n\nThe program is also supposed to include mentoring. That part has not started yet, and I will not pretend otherwise. So far the real value is the credit, a named person at Alibaba Cloud who answers, and the fact that someone outside my own head looked at the project and decided it was worth supporting.\n\n## Why I think it got in\n\nI do not know the selection criteria, so this is my read, not their words. Skillsy was already live when I applied. It had a working extension, a public site, open-source code, and a clear use case that runs on LLM APIs every time someone generates a CV. Programs like this support builders who will actually use the platform. A working product that calls models daily is an easier yes than an idea in a deck.\n\nThat is also the advice I would give anyone applying to programs like this. Build the thing first, even a small version. Put it somewhere public. Then apply, and describe plainly what it does and what you need. The form is short. The product does the talking.",
+      "coverImage": "https://drive.google.com/thumbnail?id=1C7d4VjqtdTYJTYBulUwDPdQUTBr3g51y&sz=w1600",
+      "gallery": [
+        "https://drive.google.com/thumbnail?id=1C7d4VjqtdTYJTYBulUwDPdQUTBr3g51y&sz=w1600",
+        "https://drive.google.com/thumbnail?id=1xbfj5VBgeUgXeIytWmhuuER7WfGCN3JE&sz=w1600"
+      ],
+      "tags": [
+        "Skillsy",
+        "Alibaba Cloud",
+        "Open Source",
+        "Applied AI"
+      ],
+      "category": "Applied AI",
+      "readTime": "3 min read",
+      "published": true,
+      "claps": 0,
+      "createdAt": "2026-12-13T00:00:00.000Z",
+      "updatedAt": "2026-12-13T00:00:00.000Z"
     }
   ]
 }
