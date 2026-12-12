@@ -113,12 +113,12 @@
         "Gemini API",
         "Data Automation"
       ],
-      "coverImage": "/uploads/projects/mortgage-dashboard-dark.png",
+      "coverImage": "https://drive.google.com/thumbnail?id=1lSFwsw8ecOHx8LKJuT15XdqpB55S4Hgp&sz=w1600",
       "gallery": [
-        "/uploads/projects/mortgage-dashboard-dark.png",
-        "/uploads/projects/mortgage-hub-r123.png",
-        "/uploads/projects/sales-ops-automation-99.png",
-        "/uploads/projects/doc-99-experience.png"
+        "https://drive.google.com/thumbnail?id=1lSFwsw8ecOHx8LKJuT15XdqpB55S4Hgp&sz=w1600",
+        "https://drive.google.com/thumbnail?id=1V3akuI4T9imZp_y7DZcxYTT6YUiKvkjY&sz=w1600",
+        "https://drive.google.com/thumbnail?id=1U558MhG2Cb_lmpPH4jJY8VJPToQRuF7R&sz=w1600",
+        "https://drive.google.com/thumbnail?id=1aA8_MjmJgx89BgEvz9ZUZ_Muw8vucn5J&sz=w1600"
       ],
       "demoUrl": "https://drive.google.com/file/d/1IWK0b5KeZEcCB5Qy_nenoN-_BNijMRMf/view?usp=sharing",
       "githubUrl": "",
@@ -159,9 +159,9 @@
         "SQL",
         "Data Cleaning"
       ],
-      "coverImage": "/uploads/projects/mortgage-hub-r123.png",
+      "coverImage": "https://drive.google.com/thumbnail?id=1zCQOcu8NdiLdqT0Gic_dCqeOKdaPPttf&sz=w1600",
       "gallery": [
-        "/uploads/projects/mortgage-hub-r123.png"
+        "https://drive.google.com/thumbnail?id=1zCQOcu8NdiLdqT0Gic_dCqeOKdaPPttf&sz=w1600"
       ],
       "demoUrl": "",
       "githubUrl": "",
