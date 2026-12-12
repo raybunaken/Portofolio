@@ -477,6 +477,29 @@
       "claps": 0,
       "createdAt": "2026-12-13T00:00:00.000Z",
       "updatedAt": "2026-12-13T00:00:00.000Z"
+    },
+    {
+      "id": "art-leads-aging-forecast",
+      "slug": "why-january-leads-akad-in-march",
+      "title": "Why January's Leads Akad in March",
+      "excerpt": "My manager suspected leads were slow, not lost. I measured lead aging by source and KPR type, and that one pattern changed how the division forecasts.",
+      "content": "My manager had an intuition she could not prove. Some months, leads came in heavy from the portal and paid ads, but the akad, the signed mortgage contracts, stayed small that same month. Then two months later, akad jumped, without any obvious spike in new leads. She suspected the leads were simply slow, not lost. Management wanted evidence, not intuition. My job was to check whether she was right.\n\n## The question underneath\n\nA mortgage is not an impulse purchase. Between a lead arriving and a contract being signed, there is prescreening, document collection, bank submission, appraisal, and approval. Each step takes time, and the time is not the same for every lead. If you compare this month's leads with this month's akad, you are comparing two different cohorts and drawing the wrong conclusion. A quiet akad month might just mean the harvest has not arrived yet.\n\nSo I went into the history and measured it. For every lead that eventually reached akad, how long did it take, and did that depend on where the lead came from and what kind of KPR it was? New purchase, take over, portal, paid ads, referral. The pattern was clear enough that my manager's intuition stopped being an intuition.\n\nPaid ads leads were the slowest. On average they took more than two months from arrival to akad. Take over leads and portal leads could move faster, because those customers often arrive with a property and a decision already half made. Each combination of source and KPR type had its own aging curve, its own typical delay between entering the funnel and signing.\n\n## Turning aging into a forecast\n\nOnce the aging pattern was measured, it became a formula. Instead of forecasting akad from this month's leads, the forecast spreads each month's intake across the following months according to how that source and type actually behaves. If January and February intake grows, the model does not expect the harvest in January. It expects it one, two, sometimes three months later, and it says which month each part lands in.\n\n![The reforecast model. All figures blurred](https://drive.google.com/thumbnail?id=1NyQZc-ePHK0k0bPMNNnJUnDyXUmi0Fd9&sz=w1600)\n\nThe forecast itself is built in layers. Top funnel leads by source, conversion rate by source, akad volume, then disbursement value. Every month it is reforecast against actuals, so the gap between projection and reality is visible early, while there is still time to react. My numbers then get refined further by finance and management before they become the official plan. I am fine with that. The model's job is to make the discussion concrete.\n\n## The questions it answers\n\nThe real change was not the spreadsheet. It was the kind of question my manager could ask. To hit a profit target, what does the data say we need? Which sources have to carry how much of it? What paid ads budget does that imply, given how long those leads take to mature? Before, those questions got answered with gut feeling. Now they get answered from history, with the aging built in, so nobody expects paid ads money spent this month to show up as akad this month.\n\nIt also changed how a slow month gets read. If akad is down but intake two months ago was down too, that is the pipeline working as measured, not a team failing. If akad is down while the aging model said it should be up, then something real is wrong and worth chasing.\n\n## What I learned\n\nThe formula was not complicated. The hard part was proving the intuition with data clean enough to trust, in a division where the data had been scattered across systems. That is most of my job, honestly. Someone who knows the business has a suspicion. I find whether the data agrees, turn it into something the team can reuse every month, and the suspicion becomes how the division plans.",
+      "coverImage": "https://drive.google.com/thumbnail?id=1NyQZc-ePHK0k0bPMNNnJUnDyXUmi0Fd9&sz=w1600",
+      "gallery": [
+        "https://drive.google.com/thumbnail?id=1NyQZc-ePHK0k0bPMNNnJUnDyXUmi0Fd9&sz=w1600"
+      ],
+      "tags": [
+        "Forecasting",
+        "Lead Aging",
+        "Mortgage",
+        "Data Analysis"
+      ],
+      "category": "Data Analysis",
+      "readTime": "3 min read",
+      "published": true,
+      "claps": 0,
+      "createdAt": "2026-12-13T01:00:00.000Z",
+      "updatedAt": "2026-12-13T01:00:00.000Z"
     }
   ]
 }
