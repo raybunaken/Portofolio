@@ -14,20 +14,20 @@
     "driveFolderUrl": "https://drive.google.com/drive/folders/1uKGvF30uoCoSe8vA7UP3oXcdq2jf2i3O?usp=sharing",
     "stats": [
       {
-        "label": "Workflow Faster",
-        "value": "50%"
+        "label": "Listings Behind the AVM",
+        "value": "2M+"
       },
       {
-        "label": "Analysis Errors Cut",
-        "value": "~80%"
+        "label": "Published Papers",
+        "value": "2"
       },
       {
-        "label": "Hackathon Rank",
+        "label": "BI Hackathon Semifinal",
         "value": "Top 480"
       },
       {
-        "label": "Campaign Leads",
-        "value": "+25%"
+        "label": "Automated Pipeline Syncs",
+        "value": "3x Daily"
       }
     ],
     "featuredTech": [
