@@ -319,8 +319,8 @@ export default function Hero({ profile, projects = [] }: HeroProps) {
                 AI
               </div>
               <div className="min-w-0 flex-1">
-                <p className="text-xs font-bold text-zinc-950">Honesty Validator</p>
-                <p className="text-[10px] text-zinc-500 truncate">Flags unverified metrics and skills</p>
+                <p className="text-xs font-bold text-zinc-950">Local-First, No Account</p>
+                <p className="text-[10px] text-zinc-500 truncate">Your data stays in your browser</p>
               </div>
             </div>
 
