@@ -55,8 +55,24 @@ export default function MarkdownViewer({ content }: MarkdownViewerProps) {
         .replace(/</g, "&lt;")
         .replace(/>/g, "&gt;");
 
+      // Links first, held as placeholders so later formatting passes
+      // cannot match brackets inside generated class names or URLs.
+      const links: string[] = [];
+      formatted = formatted.replace(
+        /\[(.*?)\]\((.*?)\)/g,
+        (_match, text: string, url: string) => {
+          const label = text
+            .replace(/\*\*(.*?)\*\*/g, '<strong class="font-bold text-zinc-950">$1</strong>')
+            .replace(/\*(.*?)\*/g, '<em class="italic">$1</em>');
+          links.push(
+            `<a href="${url}" target="_blank" rel="noopener noreferrer" class="text-zinc-950 underline underline-offset-4 decoration-zinc-400 hover:decoration-zinc-950 font-medium transition-colors">${label}</a>`
+          );
+          return `\u0000${links.length - 1}\u0000`;
+        }
+      );
+
       // Bold: **text**
-      formatted = formatted.replace(/\*\*(.*?)\*\*/g, '<strong class="font-bold text-[#111111]">$1</strong>');
+      formatted = formatted.replace(/\*\*(.*?)\*\*/g, '<strong class="font-bold text-zinc-950">$1</strong>');
       // Italic: *text* or _text_
       formatted = formatted.replace(/\*(.*?)\*/g, '<em class="italic">$1</em>');
       formatted = formatted.replace(/_([^_]+)_/g, '<em class="italic">$1</em>');
@@ -67,11 +83,9 @@ export default function MarkdownViewer({ content }: MarkdownViewerProps) {
         /`([^`]+)`/g,
         '<code class="px-1.5 py-0.5 rounded bg-slate-100 text-slate-800 font-mono text-[0.88em] border border-slate-200/80">$1</code>'
       );
-      // Links: [text](url)
-      formatted = formatted.replace(
-        /\[(.*?)\]\((.*?)\)/g,
-        '<a href="$2" target="_blank" rel="noopener noreferrer" class="text-zinc-950 underline underline-offset-4 decoration-zinc-400 hover:decoration-zinc-950 font-medium transition-colors">$1</a>'
-      );
+
+      // Restore links
+      formatted = formatted.replace(/\u0000(\d+)\u0000/g, (_match, index: string) => links[Number(index)]);
 
       return formatted;
     };

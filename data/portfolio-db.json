@@ -263,9 +263,9 @@
     {
       "id": "proj-absa-nlp",
       "slug": "aspect-based-sentiment-analysis",
-      "title": "Aspect-Based Sentiment Analysis (ABSA) and Customer Insights System",
-      "summary": "Skripsi at Universitas Muhammadiyah Surakarta, 2025-2026. End-to-end pipeline: data collection with Python and Playwright, aspect extraction with the Gemini API, sentiment classification with Indo-RoBERTa, and visual topic reporting.",
-      "content": "# Aspect-Based Sentiment Analysis (ABSA) and Customer Insights System\n\n**Data and NLP Analyst, Skripsi at Universitas Muhammadiyah Surakarta (2025-2026)**\n\n## Pipeline\n- Collected data with Python and Playwright.\n- Extracted aspects with the Gemini API.\n- Classified sentiment with Indo-RoBERTa.\n- Built visual topic reporting to surface customer pain points.\n\n## Research and Presentation\n- **Project Document (Drive)**: [View Project Document (Drive)](https://drive.google.com/file/d/1ojbeNcs-CRdHnmKc72U1GeWx8Ks7BjEe/view?usp=sharing)",
+      "title": "Business Intelligence Dashboard for Google Maps Review Sentiment (ABSA)",
+      "summary": "Undergraduate thesis at Universitas Muhammadiyah Surakarta, 2026. A business intelligence dashboard that collects Google Maps reviews with Playwright, extracts aspects with the Gemini API, and classifies sentiment per aspect with Indo-RoBERTa.",
+      "content": "My undergraduate thesis at Universitas Muhammadiyah Surakarta, completed in 2026, is a business intelligence dashboard for sentiment analysis and topic extraction from Google Maps reviews. The original title is Rancang Bangun Dashboard Intelijen Bisnis untuk Analisis Sentimen dan Ekstraksi Topik dari Ulasan Google Maps Menggunakan Deep Learning.\n\nBusinesses sit on thousands of Google Maps reviews but rarely read them systematically, and a single star rating hides what customers actually praise or complain about. I built an end-to-end pipeline that collects reviews with Python and Playwright, extracts the aspects customers talk about using the Gemini API, and classifies sentiment per aspect with Indo-RoBERTa, an Indonesian language model, so the output is not just positive or negative overall but which part of the business drives each reaction.\n\nThe dashboard turns that into visual topic reporting, surfacing recurring pain points and strengths a business owner can act on. The project document is available [on Google Drive](https://drive.google.com/file/d/1ojbeNcs-CRdHnmKc72U1GeWx8Ks7BjEe/view?usp=sharing).",
       "category": "AI & NLP",
       "tags": [
         "Indo-RoBERTa",
@@ -273,9 +273,8 @@
         "Playwright",
         "NLP"
       ],
-      "coverImage": "/uploads/projects/ulasan-id-absa.png",
+      "coverImage": "/uploads/projects/thesis-skripsi.png",
       "gallery": [
-        "/uploads/projects/ulasan-id-absa.png",
         "/uploads/projects/thesis-skripsi.png"
       ],
       "demoUrl": "https://drive.google.com/file/d/1ojbeNcs-CRdHnmKc72U1GeWx8Ks7BjEe/view?usp=sharing",
@@ -287,6 +286,14 @@
         {
           "label": "Model",
           "value": "Indo-RoBERTa"
+        },
+        {
+          "label": "Data Source",
+          "value": "Google Maps Reviews"
+        },
+        {
+          "label": "Thesis",
+          "value": "UMS, 2026"
         }
       ],
       "createdAt": "2026-11-01T23:26:35.000Z",
@@ -296,15 +303,15 @@
       "id": "proj-macroeconomic-shifts",
       "slug": "macroeconomic-market-shift-analysis",
       "title": "Macroeconomic Market Factor Shifts on Tech Equities (Sinta 4)",
-      "summary": "Peer-reviewed publication in JAMI (Sinta 4 Accredited) evaluating the shift of machine learning feature importance on tech equity behavior across pre- and post-COVID regimes.",
-      "content": "# Macroeconomic Market Factor Shifts on Tech Equities\n\n**Published Researcher, JAMI (Jurnal Ahli Muda Indonesia) | Sinta 4 Accredited**\n\n- **Journal**: JAMI (Jurnal Ahli Muda Indonesia) - Vol. 6 No. 2 (Desember 2025)\n- **Original Paper Title**: *Pergeseran Feature Importance pada Prediksi Pasar Saham Teknologi Menggunakan Machine Learning: Studi Komparatif Pra dan Pasca Pandemi COVID-19*\n- **Lead Author**: Dzaky Rayssa Buntoro (Universitas Muhammadiyah Surakarta)\n- **Official DOI**: [10.46510/jami.v6i2.380](https://doi.org/10.46510/jami.v6i2.380)\n- **Official OJS Publication**: [View on JAMI Portal (journal.akb.ac.id)](https://journal.akb.ac.id/index.php/jami/article/view/380)\n- **Direct PDF Backup**: [View Document on Google Drive](https://drive.google.com/file/d/1Yz-01FNK2vJ1z27GoguI-aCo2pDqa40E/view?usp=sharing)\n\n## Research Scope\nEvaluated how shifts in macroeconomic variables (such as Fed interest rate policy, ATR, and VIX) impact predictive market models (XGBoost and Random Forest) for technology sector equities (Invesco QQQ Trust / QQQ) across pre- and post-pandemic market regimes.\n\n## Methodology & Findings\n- Quantitative econometric and machine learning modeling using Python, scikit-learn, and pandas.\n- Findings indicate a measurable increase in post-pandemic predictability, with feature importance shifting from purely technical indicators to macroeconomic and volatility determinants.",
+      "summary": "Peer-reviewed paper in JAMI (Sinta 4), December 2025. I compared XGBoost and Random Forest feature importance for predicting QQQ direction before and after COVID-19, and found the market shifted from evenly spread signals to macro and volatility dominance, with F1 rising from 0.346 to 0.556.",
+      "content": "This is my peer-reviewed paper in JAMI, Jurnal Ahli Muda Indonesia, a Sinta 4 accredited journal, published in volume 6, number 2, December 2025. The original title is Pergeseran Feature Importance pada Prediksi Pasar Saham Teknologi Menggunakan Machine Learning, a comparative study of the pre and post COVID-19 periods. I wrote it as sole author while at Universitas Muhammadiyah Surakarta.\n\nThe question behind the paper is simple. Machine learning models are often treated as black boxes, but feature importance lets us ask what the model actually relies on. COVID-19 was a structural shock to financial markets, so I tested whether the hierarchy of important features shifted after it. Using daily data for the Invesco QQQ Trust as a proxy for the US technology sector, plus macroeconomic and volatility variables from FRED and Yahoo Finance, I trained XGBoost and Random Forest models separately on the pre-pandemic regime, 2018 to 2019, and the post-pandemic regime, 2021 to 2022, deliberately excluding 2020 as a transition anomaly. The target was next-day return direction. Features covered price and volume, technical indicators, macro variables such as the Fed funds rate, CPI, and the dollar index, and market volatility through ATR and VIX, with chronological train-test splits to prevent lookahead bias.\n\nThe market became measurably more predictable after the pandemic. XGBoost F1 rose from 0.346 to 0.556 and Random Forest from 0.164 to 0.544. More interesting is why. Before the pandemic, feature importance was spread evenly across price, technical, and macroeconomic variables. After it, both models concentrated on macro and volatility factors, the Fed funds rate in XGBoost and ATR and VIX in Random Forest. In other words, the market moved from many small idiosyncratic signals to one dominant macro narrative, which fits how growth stock valuations react to discount rates. The practical takeaway is that post-pandemic prediction models, and investors, have to watch the macro calendar and Fed policy first, because classical technical analysis alone no longer carries the signal.\n\nRead the paper on the [JAMI portal](https://journal.akb.ac.id/index.php/jami/article/view/380) or via its [DOI](https://doi.org/10.46510/jami.v6i2.380).",
       "category": "Quantitative Analytics",
       "tags": [
         "Python",
-        "Econometrics",
-        "Pandas",
-        "Sinta 4 Journal",
-        "Data Science"
+        "XGBoost",
+        "Random Forest",
+        "Feature Importance",
+        "Time Series"
       ],
       "coverImage": "/uploads/projects/market-shifts-sinta4.png",
       "gallery": [
@@ -313,16 +320,20 @@
       "demoUrl": "https://journal.akb.ac.id/index.php/jami/article/view/380",
       "githubUrl": "",
       "featured": true,
-      "client": "Sinta 4 Journal",
+      "client": "JAMI, Jurnal Ahli Muda Indonesia",
       "year": "2025",
       "stats": [
         {
           "label": "Publication",
-          "value": "Sinta 4"
+          "value": "Sinta 4, JAMI"
         },
         {
-          "label": "Analysis",
-          "value": "Time-Series Regression"
+          "label": "XGBoost F1",
+          "value": "0.346 to 0.556"
+        },
+        {
+          "label": "Models",
+          "value": "XGBoost, Random Forest"
         }
       ],
       "createdAt": "2026-11-01T23:26:35.000Z",
