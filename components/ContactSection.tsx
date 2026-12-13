@@ -14,14 +14,33 @@ export default function ContactSection({ profile }: ContactSectionProps) {
   const [submitted, setSubmitted] = useState(false);
   const [loading, setLoading] = useState(false);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const [error, setError] = useState(false);
+
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    const subject = encodeURIComponent(`Portfolio contact from ${formState.name}`);
-    const body = encodeURIComponent(
-      `${formState.message}\n\n---\n${formState.name}\n${formState.email}`
-    );
-    window.location.href = `mailto:${profile.email}?subject=${subject}&body=${body}`;
-    setSubmitted(true);
+    setLoading(true);
+    setError(false);
+    try {
+      const res = await fetch("https://formspree.io/f/maejonel", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({
+          name: formState.name,
+          email: formState.email,
+          message: formState.message,
+          _subject: `Portfolio contact from ${formState.name}`,
+        }),
+      });
+      if (res.ok) {
+        setSubmitted(true);
+      } else {
+        setError(true);
+      }
+    } catch {
+      setError(true);
+    } finally {
+      setLoading(false);
+    }
   };
 
   return (
@@ -144,9 +163,9 @@ export default function ContactSection({ profile }: ContactSectionProps) {
                     <div className="w-12 h-12 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center mb-4">
                       <CheckCircle2 className="w-6 h-6" />
                     </div>
-                    <h3 className="text-xl font-bold text-zinc-950">Opening Your Email App</h3>
+                    <h3 className="text-xl font-bold text-zinc-950">Message Sent</h3>
                     <p className="text-zinc-600 text-sm mt-2 max-w-xs">
-                      Your message is ready in your email app. Just press send there. If nothing opened, email me directly using the address on the left.
+                      Thanks for reaching out. Your message is on its way to my inbox, and I will reply to the email address you gave.
                     </p>
                     <button
                       onClick={() => {
@@ -202,6 +221,11 @@ export default function ContactSection({ profile }: ContactSectionProps) {
                       />
                     </div>
 
+                    {error && (
+                      <p className="text-sm text-red-600">
+                        Something went wrong sending your message. Please email me directly using the address on the left.
+                      </p>
+                    )}
                     <button
                       type="submit"
                       disabled={loading}
